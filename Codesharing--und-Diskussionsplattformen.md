@@ -1,0 +1,191 @@
+# Recherche Code-Playgrounds
+* Google Suche
+	* Suchbegriff: Alternative Codepen
+	* Treffer: [www.sitepoint.com/7-code-playgrounds/](http://www.sitepoint.com/7-code-playgrounds/)  	Durch die Seite auf den Begriff Code Playgrounds gekommen
+	* Suchbegriff: code playgrounds  
+
+	* Treffer [http://techslides.com/30-code-playgrounds-and-sharing-tools](http://techslides.com/30-code-playgrounds-and-sharing-tools)  
+	Vergleich von 30 Code Playground und Sharing Tools
+
+## Artikel die verschiedene Code-Playgrounds vergleichen	
+* [http://mediaunmasked.com/reviews/software/codepen-jsfiddle-cssdeck-liveweave-jsbin-dabblet](http://mediaunmasked.com/reviews/software/codepen-jsfiddle-cssdeck-liveweave-jsbin-dabblet) - vom 13.01.2014
+* [http://voidcanvas.com/jsbin-jsfiddle-or-codepen-which-one-to-use-and-why/](http://voidcanvas.com/jsbin-jsfiddle-or-codepen-which-one-to-use-and-why/) - vom 16.03.2014
+	
+
+***
+##JS Fiddle
+* [http://jsfiddle.net](http://jsfiddle.net)
+* Entwickler: [Piotr Zalewa](http://webdev.zalewa.info) und [Oskar Krawczyk](https://twitter.com/oskar)
+* Hoster: [Digital Ocean](https://www.digitalocean.com)
+* Unterstützt JS, CSS und HTML
+* Unterstützt SCSS und CoffeeScript
+* Closed Source
+* Einbindung zahlreicher JS-Frameworks in unterschiedlichen Versionen
+  * DOJO
+  * Processing
+  * jQuery
+  * Mootools
+  * Prototype
+* Integrierte JS-Validierung
+* Einbindung externer CSS und JS-Dateien via URI
+* Simulation von AJAX-Requests möglich
+* Echtzeitcollaboration inklusive der-Chat und Nachrichten-Chat
+* Kostenlos
+* interne Versionierung vorhanden.
+  * Durch Drücken des Buttons "upadate" wird ein Snapshot erzeugt und die Zahl im Unterpfad der URL iteriert:  
+  http://jsfiddle.net/6q3y9bqz/4/  
+  http://jsfiddle.net/6q3y9bqz/5/  
+  http://jsfiddle.net/6q3y9bqz/6/  
+* forken von Instanzen möglich
+* kein Deployment auf andere Plattformen möglich
+* Unterschiedlche Sharingfunktionen verfügbar
+  * kompletter Code kann geshared werden
+  * nur das kompilierte Ergebnis kann geshared werden
+  * Einbettung via iFrame mit unterschiedlichen Paramter. Näheres unter [http://doc.jsfiddle.net/use/embedding.html](http://doc.jsfiddle.net/use/embedding.html). 
+  * Sharing auf Twitter und Facebook
+* Guter Blog-Beitrag zu JSFiddle: [http://blog.selfhtml.org/2013/10/11/jsfiddle-fuer-anfaenger-und-fortgeschrittene/](http://blog.selfhtml.org/2013/10/11/jsfiddle-fuer-anfaenger-und-fortgeschrittene/)
+  
+![image](images/screenshot_js_fiddle.jpg)
+
+##JS Bin
+* [http://jsbin.com](http://jsbin.com)
+* Entwickler: Siehe unter [https://github.com/jsbin/jsbin/graphs/contributors](https://github.com/jsbin/jsbin/graphs/contributors)
+* Von den Funktionen und Features sehr ähnlich wie JS Bin
+* Unterstützt Markdown, Jade, LEss, Myth, Stylus, SASS, SCSS Coffeescript etc. (Also wesentlich mehr als jsfiddle)
+* Open Source - gehostet auf GitHub [https://github.com/jsbin/jsbin](https://github.com/jsbin/jsbin)
+* Simulation von AJAX-Requests möglich. Siehe [http://jsbin.tumblr.com/post/9246335362/testing-ajax-requests-one-of-js-bins-original](http://jsbin.tumblr.com/post/9246335362/testing-ajax-requests-one-of-js-bins-original)
+* Kein Sharing auf Twitter und Facebook
+* Export als GitHub Ghist
+* Design ist sehr funktional. Eigene Bereiche zur Eingabe von HTML-, CSS- und JavaScript-Code, für das "kompilierte Ergebnis" und Consolen-Ausgaben. Bereiche sind in ihrer Größe anpassbar. Über die Seitenleiste am linken Rand kann die Instanz konfiguriert werden. Zudem sind die Bereiche ein- und ausblendbar
+* Kostenlos
+* Kostenpflichtige Version bietet weitere Features. Siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade)
+* kollaboratives Arbeiten nicht möglich
+
+![image](images/screenshot_js_bin.jpg)
+
+##Codepen
+* [http://codepen.io](http://codepen.io)
+* Entwickler: [Alex Vazquez](http://almostpolished.com/), [Tim Sabat](Tim Sabat), [Chris Coyier](Chris Coyier) 
+* Von den Funktionen und Features sehr ähnlich wie JS Bin
+* keine Versionierungsfunktion
+* Unterstützt Markdown, Jade, Haml, SCCS, SASS, LESS, Stylus, CoffeeScript etc. (Also wesentlich mehr als jsfiddle)
+* Closed Source. CodePen ist zwar auf GitHub vertreten unter [https://github.com/CodePen](https://github.com/CodePen), jedoch ist der Sourcecode von CodePen nicht öffentlich zugänglich
+* Sharing auf Twitter, Facebook und Google+ möglich
+* Export als GitHub Ghist, Zip-Datei oder Einbettung als iFrame der aktuellen Instanz mit sehr vielen Einstellungsmöglichkeiten
+* Kostenlos
+* Kostenpflichtige Version bietet weitere Features. Siehe [https://codepen.io/signup](https://codepen.io/signup) 
+* Kostenpflichtige Version ermöglicht erst kollaboratives Arbeiten
+
+![image](images/screenshot_codepen.jpg)
+
+##CSS DECK
+* [http://cssdeck.com](http://cssdeck.com)
+* Entwickler: [Rishabh](http://codetheory.in)
+* Von den Funktionen und Features sehr ähnlich wie JS Bin
+* keine Versionierungsfunktion vorhanden
+* Closed Source
+* Sharing auf Twitter, Facebook und Google+ möglich
+* keine Exportmöglichkeiten
+* komplett kostenlos
+* Instanzen können private gesetzt werden
+* kollaboratives Arbeiten ist möglich inklusive Kommentarfunktion / Chat
+* Codingprozess kann als 'Codecast' aufgenommen werden.
+![image](images/screenshot_cssdeck.jpg)
+
+##Dabblet
+* Funktionsumfang im Vergleich zu den anderen Code-Playgrounds eingeschränkter
+* Open Source. Code ist auf GitHub gehostet unter [https://github.com/LeaVerou/dabblet](https://github.com/LeaVerou/dabblet)
+* JS-Unterstützung ist noch im Alpha-Stadium
+* Keine Versionierungsfunktion
+* Keine Unterstützung durch externen Bibliotheken oder Prärpozessoren
+* Keine Sharing- oder Exportfunktion
+* kollaboratives Arbeiten nicht möglich
+* Codevalidierung über externe Dienste
+* HTML, CSS und JS kann nicht zur gleichen Zeit angezeigt werden
+* Kostenlos
+![image](images/screenshot_dabblet.jpg)
+
+##Liveweave
+* [http://liveweave.com](http://liveweave.com)
+* Entwickler: [Amit Sen](http://amitavasen.com/)
+* Closed Source
+* Von den Funktionen und Features sehr ähnlich wie JS Bin
+* Unterstützt JS, CSS und HTML
+* Keine Unterstützung durch Präprozessoren
+* Einbindung zahlreicher Frameworks
+* Closed Source
+* Autocompletion bei HTML, CSS und JS
+* Live-Validierung
+* Umschalter Livemode ein/aus
+* Echtzeitcollaboration inklusive Audio-Chat und Nachrichten-Chat
+* Kostenlos
+* keine Versionierung
+* Exportfunktion: Code ist als HTML- oder Zip-File downloadbar
+* keine Sharhingfunktion
+![image](images/screenshot_liveweave.jpg)
+
+***
+
+* Google Suche
+  * Suchbegriffe: online design collaboration
+  * Vergleich von tools für Online-Kollaboration speziell für Designer
+  [http://www.creativebloq.com/design/online-collaboration-tools-912855](http://www.creativebloq.com/design/online-collaboration-tools-912855) - vom 11.06.2014
+  
+  
+##Trello
+* Projektmanagement-Tool
+* Kostenlos
+* Eventuell für den redaktionellen Prozess geeignet
+* Projekte werden in sogenannten Boards verwaltet
+* ein Board enthält mehrere Listen, vergleichbar mit Aufgabenlisten
+* eine Liste enthält mehrere Karten, vergleichbar mit einer Aufgabe
+* Zu jeder Karte kann von jedem Teammitglied kommentiert werden
+* Zu jeder Karte können mehrere Checklisten erstellt werden
+* Zu jeder Karte können mehrere Anhänge vom lokalen Rechner, via Google Drive, Dropbox, Box und One Drive oder URL hinzugefügt werden 
+
+##flatsies
+* [http://flatsi.es](http://flatsi.es)
+* Tool für Designer zum Sharen von Konzepten
+* Ich habe leider keine Möglichkeit gefunden mich zu registrieren. Demnach konnte ich das Tool nicht testen
+* Zur Verwaltung von bis zu vier Projekten kostenlos.
+
+##Yammer
+* [https://www.yammer.com](https://www.yammer.com)
+* Soziales Netzwerk für Unternehmen
+
+#Red Pen
+* [https://redpen.io](https://redpen.io)
+* Tool für Designer zum Sharen von Konzepten
+* User Designentwürfe an definierten Stellen im Bild kommentieren (das geht auch ohne Anmeldung)
+* Es können ausschließlich Bilddateien hochgeladen werden
+* Tool für Designer zum Sharen von Konzepten
+* $20/month for 5 projects.
+
+* Google Suche
+	* Suchbegriffe: Alternative to stackoverflow
+	* Treffer: [http://www.quora.com/Is-there-an-open-source-alternative-to-StackOverflow-I-can-use-for-internal-Q-A](http://www.quora.com/Is-there-an-open-source-alternative-to-StackOverflow-I-can-use-for-internal-Q-A)
+# Question-answer systems	
+#stackoverflow
+
+#QSQA
+* open source
+
+# Answerhub
+* von den Entwicklern von QSQA
+* Variante von QSQA für professionelle user
+* Ermöglicht das Erstellen einer eigenen Online-Community
+* Zielgruppe: Softwareentwickler und Webdesigner
+* nicht kostenlos
+* durch Plugins erweiterbar
+
+
+
+
+
+
+
+
+
+
+
+  	
