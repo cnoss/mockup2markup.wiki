@@ -1,4 +1,15 @@
-# Recherche Code-Playgrounds
+# Übersicht und Analyse von Onlinetools für den Entwicklungsprozess von web-basierten Anwendungen
+In diesem Artikel geht es um die Analyse und den Vergleich von Communitys, Plattformen, Portalen und Tools, die im Entwicklungsprozess von web-basierten Anwendungen eine Rolle spielen können. Vorteile sind, dass eine lokale Konfiguration und Installation 
+
+##Code-Playgrounds
+Eine Art von Tools, die relevant sind und bei Webentwicklern immer beliebter werden, sind die sogenannten Code-Playgrounds. Ein Code-Playground ist ein Online-Dienst, der es ermöglicht Code direkt im Browser zu schreiben und auszuführen. Ein zusätzlicher Webserver, lokaler Editor oder eine Entwicklungsumgebung werden foglich nicht benötigt. Das heißt es Fallen auch die Arbeitsschritte weg, die benötigt werden um Code lokal oder auf einem entfernten Server auszuführen. Wie z.B. die Konfiguration von Webserver und Entwicklungsumgebung, das Erstellen der Dateien in denen gecoded wird oder das Herunterladen und/oder die Einrichtung von Frameworks und Libraries.
+
+Die meisten Playgrounds können kostenlos verwendet werden. Zum Teil bieten diese gegen Bezahlung Premiumdienste an. In der Regel kann der entwickelte Code über eine eindeutige URL geteilt, in andere Webseiten eingebettet werden oder von anderen Nutzern "geforkt" werden.  
+
+Dadurch ergeben sich unterschiedliche Szenarien in denen die Code-Playgrounds Verwendung finden. In der Regel werden sie jedoch nicht dazu genutzt komplette web-basierte Projekte darin zu entwickeln sondern für kleinere Anwendungsfälle. Z.B. werden Proof of Conepts oder Prototypen damit erstellt, Codeschnipsel erzeugt und getest, die bestimmte Probleme lösen oder die zu Demonstrationszwecken in Tutorials oder in der Beschreibung von best practices eingebettet werden.
+
+
+
 * Google Suche
 	* Suchbegriff: Alternative Codepen
 	* Treffer: [www.sitepoint.com/7-code-playgrounds/](http://www.sitepoint.com/7-code-playgrounds/)  	Durch die Seite auf den Begriff Code Playgrounds gekommen
