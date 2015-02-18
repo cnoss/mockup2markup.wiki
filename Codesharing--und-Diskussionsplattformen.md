@@ -1,5 +1,5 @@
 # Übersicht und Analyse von Onlinetools für den Entwicklungsprozess von web-basierten Anwendungen
-In diesem Artikel geht es um die Analyse und den Vergleich von Communitys, Plattformen, Portalen und Tools, die im Entwicklungsprozess von web-basierten Anwendungen eine Rolle spielen können. Vorteile sind, dass eine lokale Konfiguration und Installation 
+In diesem Artikel geht es um die Analyse und den Vergleich von Communitys, Plattformen, Portalen und Tools, die im Entwicklungsprozess von web-basierten Anwendungen eine Rolle spielen können.
 
 ##Code-Playgrounds
 Eine Art von Tools, die relevant sind und bei Webentwicklern immer beliebter werden, sind die sogenannten Code-Playgrounds. Ein Code-Playground ist ein Online-Dienst, der es ermöglicht Code direkt im Browser zu schreiben und auszuführen. Ein zusätzlicher Webserver, lokaler Editor oder eine Entwicklungsumgebung werden foglich nicht benötigt. Das heißt es Fallen auch die Arbeitsschritte weg, die benötigt werden um Code lokal oder auf einem entfernten Server auszuführen. Wie z.B. die Konfiguration von Webserver und Entwicklungsumgebung, das Erstellen der Dateien in denen gecoded wird oder das Herunterladen und/oder die Einrichtung von Frameworks und Libraries.
@@ -8,6 +8,20 @@ Die meisten Playgrounds können kostenlos verwendet werden. Zum Teil bieten dies
 
 Dadurch ergeben sich unterschiedliche Szenarien in denen die Code-Playgrounds Verwendung finden. In der Regel werden sie jedoch nicht dazu genutzt komplette web-basierte Projekte darin zu entwickeln sondern für kleinere Anwendungsfälle. Z.B. werden Proof of Conepts oder Prototypen damit erstellt, Codeschnipsel erzeugt und getest, die bestimmte Probleme lösen oder die zu Demonstrationszwecken in Tutorials oder in der Beschreibung von best practices eingebettet werden.
 
+Es gibt unterschiedliche Kategorien in denen Code-Playgrounds eingeordnet werden können.
+
+* Online Compiled Source Code Playgrounds  
+Dies sind Playgrounds für Programmiersprachen deren Quellcode zunächst kompiliert werden muss, bevor das entwickelte Programm ausgeführt werden kann. Der Prozess von der Kompilierung bis zum Ausführen der Anwendung findet komplett online statt.
+* Online Web Client-Side Source Code Playgrounds  
+Playgrounds die speziell auf die clientseitige Webentwicklung ausgelegt sind werden dieser Kategorie zugeordnet. Hierunter zählen das Entwickeln mit HTML, CSS und JavaScript.
+* Online Web Server-Side Source Code Playgrounds
+Dies sind die Gegenstücke zu den "Web Client-Side Source Code Playgrounds" und unterstützen serverseitige Technologien und Sprachen wie SQL, PHP und Node.js.
+
+Eine Übersicht von Playgrounds mit Zuordnung zu den Kategorien befindet sich auf [http://en.wikipedia.org/wiki/Online_Source_Code_Playgrounds](http://en.wikipedia.org/wiki/Online_Source_Code_Playgrounds)(aufgerufen am 18.02.2015)
+
+###Vergleich von Online Web Server-Side Source Code Playgrounds
+
+Da das Projekt "Mockup2markup" sich an Frontend-Entwickler richtet, wird sich der folgende Abschnitt ausschließlich mit Online Web Server-Side Source Code Playgrounds beschäftigen.
 
 
 * Google Suche
