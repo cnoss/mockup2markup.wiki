@@ -1,8 +1,8 @@
 # Übersicht und Analyse von Onlinetools für den Entwicklungsprozess von web-basierten Anwendungen
-In diesem Artikel geht es um die Analyse und den Vergleich von Communitys, Plattformen, Portalen und Tools, die im Entwicklungsprozess von web-basierten Anwendungen eine Rolle spielen können.
+In diesem Artikel geht es um die Analyse und den Vergleich von Communitys, Plattformen, Portalen und Tools, die im Entwicklungsprozess des Frontends von web-basierten Anwendungen eine Rolle spielen können.
 
 ##Code-Playgrounds
-Eine Art von Tools, die relevant sind und bei Webentwicklern immer beliebter werden, sind die sogenannten Code-Playgrounds. Ein Code-Playground ist ein Online-Dienst, der es ermöglicht Code direkt im Browser zu schreiben und auszuführen. Ein zusätzlicher Webserver, lokaler Editor oder eine Entwicklungsumgebung werden foglich nicht benötigt. Das heißt es Fallen auch die Arbeitsschritte weg, die benötigt werden um Code lokal oder auf einem entfernten Server auszuführen. Wie z.B. die Konfiguration von Webserver und Entwicklungsumgebung, das Erstellen der Dateien in denen gecoded wird oder das Herunterladen und/oder die Einrichtung von Frameworks und Libraries.
+Eine Art von Tools, die relevant sind und bei Webentwicklern immer beliebter werden, sind die sogenannten Code-Playgrounds. Ein Code-Playground ist ein Online-Dienst, der es ermöglicht Code direkt im Browser zu schreiben und auszuführen. Ein zusätzlicher Webserver, lokaler Editor oder eine Entwicklungsumgebung werden foglich nicht benötigt. Das heißt es fallen auch die Arbeitsschritte weg, die benötigt werden um Code lokal oder auf einem entfernten Server auszuführen. Wie z.B. die Konfiguration von Webserver und Entwicklungsumgebung, das Erstellen der Dateien in denen gecoded wird oder das Herunterladen und/oder die Einrichtung von Frameworks und Libraries.
 
 Die meisten Playgrounds können kostenlos verwendet werden. Zum Teil bieten diese gegen Bezahlung Premiumdienste an. In der Regel kann der entwickelte Code über eine eindeutige URL geteilt, in andere Webseiten eingebettet werden oder von anderen Nutzern "geforkt" werden.  
 
@@ -14,23 +14,16 @@ Es gibt unterschiedliche Kategorien in denen Code-Playgrounds eingeordnet werden
 Dies sind Playgrounds für Programmiersprachen deren Quellcode zunächst kompiliert werden muss, bevor das entwickelte Programm ausgeführt werden kann. Der Prozess von der Kompilierung bis zum Ausführen der Anwendung findet komplett online statt.
 * Online Web Client-Side Source Code Playgrounds  
 Playgrounds die speziell auf die clientseitige Webentwicklung ausgelegt sind werden dieser Kategorie zugeordnet. Hierunter zählen das Entwickeln mit HTML, CSS und JavaScript.
-* Online Web Server-Side Source Code Playgrounds
+* Online Web Server-Side Source Code Playgrounds  
 Dies sind die Gegenstücke zu den "Web Client-Side Source Code Playgrounds" und unterstützen serverseitige Technologien und Sprachen wie SQL, PHP und Node.js.
 
 Eine Übersicht von Playgrounds mit Zuordnung zu den Kategorien befindet sich auf [http://en.wikipedia.org/wiki/Online_Source_Code_Playgrounds](http://en.wikipedia.org/wiki/Online_Source_Code_Playgrounds)(aufgerufen am 18.02.2015)
 
+
 ###Vergleich von Online Web Server-Side Source Code Playgrounds
 
-Da das Projekt "Mockup2markup" sich an Frontend-Entwickler richtet, wird sich der folgende Abschnitt ausschließlich mit Online Web Server-Side Source Code Playgrounds beschäftigen.
-
-
-* Google Suche
-	* Suchbegriff: Alternative Codepen
-	* Treffer: [www.sitepoint.com/7-code-playgrounds/](http://www.sitepoint.com/7-code-playgrounds/)  	Durch die Seite auf den Begriff Code Playgrounds gekommen
-	* Suchbegriff: code playgrounds  
-
-	* Treffer [http://techslides.com/30-code-playgrounds-and-sharing-tools](http://techslides.com/30-code-playgrounds-and-sharing-tools)  
-	Vergleich von 30 Code Playground und Sharing Tools
+Da das Projekt "Mockup2markup" sich an Frontend-Entwickler richtet, wird sich der folgende Abschnitt ausschließlich mit Online Web Server-Side Source Code Playgrounds beschäftigen.  
+Recherchiert man über die Suchmaschine Google nach den Stichworten "code playgrounds" stößt man auf die Seite [http://techslides.com/30-code-playgrounds-and-sharing-tools](http://techslides.com/30-code-playgrounds-and-sharing-tools)(aufgerufen am 19.02.2015) welche eine Übersicht über 30 Code Playgrounds und Sharing Tools bietet. Betrachtet man davon nur die Tools die für die Frontentwicklung ausgelegt sind und HTML, CSS und JavaScript unterstützen, bleiben acht Stück über.
 
 ## Artikel die verschiedene Code-Playgrounds vergleichen	
 * [http://mediaunmasked.com/reviews/software/codepen-jsfiddle-cssdeck-liveweave-jsbin-dabblet](http://mediaunmasked.com/reviews/software/codepen-jsfiddle-cssdeck-liveweave-jsbin-dabblet) - vom 13.01.2014
@@ -39,10 +32,16 @@ Da das Projekt "Mockup2markup" sich an Frontend-Entwickler richtet, wird sich de
 
 ***
 ##JS Fiddle
-* [http://jsfiddle.net](http://jsfiddle.net)
-* Entwickler: [Piotr Zalewa](http://webdev.zalewa.info) und [Oskar Krawczyk](https://twitter.com/oskar)
-* Hoster: [Digital Ocean](https://www.digitalocean.com)
-* Unterstützt JS, CSS und HTML
+| Website        | [http://jsfiddle.net](http://jsfiddle.net)           |
+| :------------- |:-------------| 
+| Entwickler      | [Piotr Zalewa](http://webdev.zalewa.info) und [Oskar Krawczyk](https://twitter.com/oskar)|
+| Hoster | [Digital Ocean](https://www.digitalocean.com) |
+| Unterstützte Präprozessoren | * SCSS * CoffeScript |
+| Closed Source |  komplett Kostenlos |
+
+* Unterstützte Präprozessoren 
+* Entwickler: 
+* Hoster: 
 * Unterstützt SCSS und CoffeeScript
 * Closed Source
 * Einbindung zahlreicher JS-Frameworks in unterschiedlichen Versionen
@@ -70,7 +69,7 @@ Da das Projekt "Mockup2markup" sich an Frontend-Entwickler richtet, wird sich de
   * Sharing auf Twitter und Facebook
 * Guter Blog-Beitrag zu JSFiddle: [http://blog.selfhtml.org/2013/10/11/jsfiddle-fuer-anfaenger-und-fortgeschrittene/](http://blog.selfhtml.org/2013/10/11/jsfiddle-fuer-anfaenger-und-fortgeschrittene/)
   
-![image](images/screenshot_js_fiddle.jpg)
+<!--![image](images/screenshot_js_fiddle.jpg)-->
 
 ##JS Bin
 * [http://jsbin.com](http://jsbin.com)
