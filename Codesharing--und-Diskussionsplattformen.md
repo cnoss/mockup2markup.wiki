@@ -35,56 +35,59 @@ Recherchiert man über die Suchmaschine Google nach den Stichworten "code playgr
 | Website        | [http://jsfiddle.net](http://jsfiddle.net)           |
 | :------------- |:-------------| 
 | Entwickler      | [Piotr Zalewa](http://webdev.zalewa.info) und [Oskar Krawczyk](https://twitter.com/oskar)|
-| Hoster | [Digital Ocean](https://www.digitalocean.com) |
-| Unterstützte Präprozessoren | * SCSS * CoffeScript |
-| Closed Source |  komplett Kostenlos |
+| Unterstützte Präprozessoren | CoffeScript, SCSS |
+| Unterstützte Frameworks | über 30 Stück unter anderem DOJO, Processing, jQuery, Mootools und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
+| Open Source | nein |
+| Kostenloas | Ja |
 
-* Unterstützte Präprozessoren 
-* Entwickler: 
-* Hoster: 
-* Unterstützt SCSS und CoffeeScript
-* Closed Source
-* Einbindung zahlreicher JS-Frameworks in unterschiedlichen Versionen
-  * DOJO
-  * Processing
-  * jQuery
-  * Mootools
-  * Prototype
-* Integrierte JS-Validierung
-* Einbindung externer CSS und JS-Dateien via URI
-* Simulation von AJAX-Requests möglich
-* Echtzeitcollaboration inklusive der-Chat und Nachrichten-Chat
-* Kostenlos
-* interne Versionierung vorhanden.
-  * Durch Drücken des Buttons "upadate" wird ein Snapshot erzeugt und die Zahl im Unterpfad der URL iteriert:  
-  http://jsfiddle.net/6q3y9bqz/4/  
-  http://jsfiddle.net/6q3y9bqz/5/  
-  http://jsfiddle.net/6q3y9bqz/6/  
-* forken von Instanzen möglich
-* kein Deployment auf andere Plattformen möglich
-* Unterschiedlche Sharingfunktionen verfügbar
-  * kompletter Code kann geshared werden
-  * nur das kompilierte Ergebnis kann geshared werden
-  * Einbettung via iFrame mit unterschiedlichen Paramter. Näheres unter [http://doc.jsfiddle.net/use/embedding.html](http://doc.jsfiddle.net/use/embedding.html). 
-  * Sharing auf Twitter und Facebook
+### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
+Die Sharingfunktionen von JS Fiddle sind breit gefächert. So kann der komplette Code über eine URL geshared werden oder nur das gerenderte Ergebnis. Zudem kann eine Instanz auf Facebook oder Twitter publiziert werden oder via iFrame eingebettet werden, welches mit unterschiedlichen Parametern noch konfiguriert werden kann. Hierzu gibt es auf [http://doc.jsfiddle.net/use/embedding.html](http://doc.jsfiddle.net/use/embedding.html) eine Dokumentation. Einzelne Instanzen können auch von anderen Nutzern geforkt werden.
+
+Kollaboratives Arbeiten an einer instanz ist mit JS Fiddle möglich. Zudem kann dabei auch via Chat und Audio-Chat kommuniziert werden.  
+
+Eine Kommentar oder Bewertungsfunktion von erstellten Instanzen ist nicht möglich
+
+### Weitere Funktionen
+JS Fiddle bietet eine intergrierte Versionierung. Nachdem der Update-Button gedrückt wurde, wird ein Snapshot der Instanz erstellt und die Zahl im Unterpfad der URL wird iteriert:  
+http://jsfiddle.net/6q3y9bqz/4/  
+http://jsfiddle.net/6q3y9bqz/5/  
+http://jsfiddle.net/6q3y9bqz/6/  
+Über diese URL kann auf die vorherigen Zustände der Instanz zugegriffen werden.
+  
+Des Weiteren kann exterens JavaScript unter Angabe einer URL eingebettet werden und AJAX-Requests simuliert werden. Weiteres zu AJAX-Requests auf auf [http://doc.jsfiddle.net/use/echo.html](http://doc.jsfiddle.net/use/echo.html).  
+Über JSHint kann der eingegebenen JavaScript-Code validiert werden.
+
 * Guter Blog-Beitrag zu JSFiddle: [http://blog.selfhtml.org/2013/10/11/jsfiddle-fuer-anfaenger-und-fortgeschrittene/](http://blog.selfhtml.org/2013/10/11/jsfiddle-fuer-anfaenger-und-fortgeschrittene/)
   
-<!--![image](images/screenshot_js_fiddle.jpg)-->
+![image](images/screenshot_js_fiddle.jpg)
 
 ##JS Bin
-* [http://jsbin.com](http://jsbin.com)
-* Entwickler: Siehe unter [https://github.com/jsbin/jsbin/graphs/contributors](https://github.com/jsbin/jsbin/graphs/contributors)
-* Von den Funktionen und Features sehr ähnlich wie JS Bin
-* Unterstützt Markdown, Jade, LEss, Myth, Stylus, SASS, SCSS Coffeescript etc. (Also wesentlich mehr als jsfiddle)
-* Open Source - gehostet auf GitHub [https://github.com/jsbin/jsbin](https://github.com/jsbin/jsbin)
-* Simulation von AJAX-Requests möglich. Siehe [http://jsbin.tumblr.com/post/9246335362/testing-ajax-requests-one-of-js-bins-original](http://jsbin.tumblr.com/post/9246335362/testing-ajax-requests-one-of-js-bins-original)
-* Kein Sharing auf Twitter und Facebook
-* Export als GitHub Ghist
-* Design ist sehr funktional. Eigene Bereiche zur Eingabe von HTML-, CSS- und JavaScript-Code, für das "kompilierte Ergebnis" und Consolen-Ausgaben. Bereiche sind in ihrer Größe anpassbar. Über die Seitenleiste am linken Rand kann die Instanz konfiguriert werden. Zudem sind die Bereiche ein- und ausblendbar
-* Kostenlos
-* Kostenpflichtige Version bietet weitere Features. Siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade)
-* kollaboratives Arbeiten nicht möglich
+| Website        | [http://jsbin.com](http://jsbin.com)  |
+| :------------- |:-------------| 
+| Entwickler      | [https://github.com/jsbin/jsbin/graphs/contributors](https://github.com/jsbin/jsbin/graphs/contributors)s|
+| Unterstützte Präprozessoren | Less, Myth, SASS, SCSS, Stylus, Jade |
+| Unterstützte Frameworks | über 30 Stück unter anderem DOJO, Processing, jQuery, Mootools und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
+| Open Source | ja [https://github.com/jsbin/jsbin/](https://github.com/jsbin/jsbin/) |
+| Kostenloas | Grundfunktionen Ja, erweiterte Funktionen kosten 8€ pr Monat. Features siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade) |
 
+### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
+Wie bei JS Fiddle kann der komplette Code über eine URL geshared werden, oder nur das gerenderte Ergebnis. Eine Einbettung als iFrame ist auch möglich, jedoche kein Publikation via Twitter oder Facebook. Stattdessen kann der Code als GitHub Gist exportiert und damit anderen Nutzern zur Verfügung gestellt werden. Jedes Gist kann von anderen Nutzern kommentiert und über die "Star-Function" bewertet werden. Da jedes Gist ein eigenes Repository darstellt, stehen hier alle Funktionen die Git-Repositories bieten (forken, klonen, Versionierung etc.) zur Verfügung.  
+Wie bei JS Fiddle können einzelnen Instanzen von anderen Nutzern geforkt werden.
+
+Kollaboratives Arbeiten ist mit JS Bin nicht möglich, aber in der Enwicklung.
+
+Eine Kommentar oder Bewertungsfunktion von erstellten Instanzen ist nicht vorhanden, aber wie zuvor in Kombination über GitHub Gists möglich.
+
+### Weitere Funktionen
+JS Bin bietet eine integrierte Versionierung, die genauso funktionert wie bei JS Fiddle
+  
+Des Weiteren kann exterens JavaScript unter Angabe einer URL eingebettet werden und AJAX-Requests simuliert werden (siehe [http://jsbin.com/help/ajax-requests](http://jsbin.com/help/ajax-requests).
+
+Zu den üblichen Fenstern in den HTML, CSS und JavaScript erzeugt wird und das Ergebnis gerendert wird, gibt es ein Fenster in denen Konsolenausgaben geschrieben werden.
+
+Im Gegensatz zu JS Fiddle wird das Ergebnis der Instanzen in Echtzeit nach jeder Eingabe von Quellcode gerendert. Die automatische Ausführung von JavaScript kann optional aktiviert werden.
+
+In der kostenpflichtigen Pro-Version werden noch weitere features angeboten. Weitere Informationen dazu unter [https://jsbin.com/upgrade](https://jsbin.com/upgrade)
 ![image](images/screenshot_js_bin.jpg)
 
 ##Codepen
