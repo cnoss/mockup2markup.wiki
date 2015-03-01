@@ -76,7 +76,7 @@ Wie bei JS Fiddle können einzelnen Instanzen von anderen Nutzern geforkt werden
 
 Kollaboratives Arbeiten ist mit JS Bin nicht möglich, aber in der Enwicklung.
 
-Eine Kommentar oder Bewertungsfunktion von erstellten Instanzen ist nicht vorhanden, aber wie zuvor in Kombination über GitHub Gists möglich.
+Eine Kommentar oder Bewertungsfunktion von erstellten Instanzen ist nicht vorhanden, aber wie zuvor beschrieben in Kombination über GitHub Gists möglich.
 
 ### Weitere Funktionen
 JS Bin bietet eine integrierte Versionierung, die genauso funktionert wie bei JS Fiddle
@@ -91,17 +91,34 @@ In der kostenpflichtigen Pro-Version werden noch weitere features angeboten. Wei
 ![image](images/screenshot_js_bin.jpg)
 
 ##Codepen
-* [http://codepen.io](http://codepen.io)
-* Entwickler: [Alex Vazquez](http://almostpolished.com/), [Tim Sabat](Tim Sabat), [Chris Coyier](Chris Coyier) 
-* Von den Funktionen und Features sehr ähnlich wie JS Bin
-* keine Versionierungsfunktion
-* Unterstützt Markdown, Jade, Haml, SCCS, SASS, LESS, Stylus, CoffeeScript etc. (Also wesentlich mehr als jsfiddle)
-* Closed Source. CodePen ist zwar auf GitHub vertreten unter [https://github.com/CodePen](https://github.com/CodePen), jedoch ist der Sourcecode von CodePen nicht öffentlich zugänglich
-* Sharing auf Twitter, Facebook und Google+ möglich
-* Export als GitHub Ghist, Zip-Datei oder Einbettung als iFrame der aktuellen Instanz mit sehr vielen Einstellungsmöglichkeiten
-* Kostenlos
-* Kostenpflichtige Version bietet weitere Features. Siehe [https://codepen.io/signup](https://codepen.io/signup) 
-* Kostenpflichtige Version ermöglicht erst kollaboratives Arbeiten
+| Website        | [http://codepen.io](http://codepen.io  |
+| :------------- |:-------------| 
+| Entwickler      | [Piotr Zalewa](http://webdev.zalewa.info) und [Oskar Krawczyk](https://twitter.com/oskar)|
+| Unterstützte Präprozessoren | SASS, SCSS, LESS, Stylus, Haml, Markdown, Slim, Jade, CoffeeScript, |
+| Unterstützte Frameworks | jQuery, jQuery UI, AngularJS, Prototype, YUI, Ext JS, Dojo und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
+| Open Source | nein |
+| Kostenloas | Ja |
+
+
+### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
+
+Ein Codepen kann über eine eindeutige URL geshared werden. Die Einbettung als iFrame ist nicht möglich, dafür kann der Code auf Twitter, Facebook oder Google+ publiziert werden. Ein Export als GitHub Gist ist möglich. Welche Vorteile das bringt wird in dem Kapitel zu JS Bin erläutert
+Einzelnen Instanzen könen nach dem ersten Speichern  von anderen Nutzern geforkt werden.
+
+Kollaboratives Arbeiten ist mit Codepen erst in der kostenpflichtigen Version möglich. 
+
+Eine Kommentar oder Bewertungsfunktion von erstellten Instanzen ist, zumindest in der kostenlosen Version nicht möglich. Allerdings können die exportieren GitHub Ghists kommentiert und bewertet werden. Ob es entsprechende funktionen auch bei den kostenpflichtigen Version möglich ist, konnte nicht getestet werden.
+
+### Weitere Funktionen
+Codepen bietet bietet keine integrierte Versionierung.
+  
+Des Weiteren kann exterens JavaScript unter Angabe einer URL eingebettet werden und AJAX-Requests simuliert werden (siehe [http://blog.codepen.io/2013/09/23/ajax-codepen/](http://blog.codepen.io/2013/09/23/ajax-codepen/).
+
+Bei der Anordnung der Fenster bietet Codepen viele Möglichkeiten. Einzelne Fenster können in der Größe verändert werden, ein und ausgeblendet werden und auf drei unterschiedliche Arten angeordnet werden.
+
+Der Benutzer kann entscheiden ob das Ergebnis der Instanzen in Echtzeit nach jeder Eingabe von Quellcode automatisch gerendert wird oder erst nach dem Druck auf einen enstprechenden Button.
+
+In der kostenpflichtigen Pro-Version werden noch weitere features angeboten. Weitere Informationen dazu unter [[http://blog.codepen.io/2013/09/23/ajax-codepen/]([http://blog.codepen.io/2013/09/23/ajax-codepen/](http://blog.codepen.io/2013/09/23/ajax-codepen/)
 
 ![image](images/screenshot_codepen.jpg)
 
