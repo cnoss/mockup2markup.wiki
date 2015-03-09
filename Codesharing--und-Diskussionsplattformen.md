@@ -68,7 +68,7 @@ Des Weiteren kann exterens JavaScript unter Angabe einer URL eingebettet werden 
 | Unterstützte Präprozessoren | Less, Myth, SASS, SCSS, Stylus, Jade |
 | Unterstützte Frameworks | über 30 Stück unter anderem DOJO, Processing, jQuery, Mootools und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
 | Open Source | ja [https://github.com/jsbin/jsbin/](https://github.com/jsbin/jsbin/) |
-| Kostenloas | Grundfunktionen Ja, erweiterte Funktionen kosten 8€ pr Monat. Features siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade) |
+| Kostenloas | Grundfunktionen Ja, erweiterte Funktionen kosten 8€ pro Monat. Features siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade) |
 
 ### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
 Wie bei JS Fiddle kann der komplette Code über eine URL geshared werden, oder nur das gerenderte Ergebnis. Eine Einbettung als iFrame ist auch möglich, jedoche kein Publikation via Twitter oder Facebook. Stattdessen kann der Code als GitHub Gist exportiert und damit anderen Nutzern zur Verfügung gestellt werden. Jedes Gist kann von anderen Nutzern kommentiert und über die "Star-Function" bewertet werden. Da jedes Gist ein eigenes Repository darstellt, stehen hier alle Funktionen die Git-Repositories bieten (forken, klonen, Versionierung etc.) zur Verfügung.  
@@ -97,7 +97,7 @@ In der kostenpflichtigen Pro-Version werden noch weitere features angeboten. Wei
 | Unterstützte Präprozessoren | SASS, SCSS, LESS, Stylus, Haml, Markdown, Slim, Jade, CoffeeScript, |
 | Unterstützte Frameworks | jQuery, jQuery UI, AngularJS, Prototype, YUI, Ext JS, Dojo und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
 | Open Source | nein |
-| Kostenloas | Ja |
+| Kostenloas | Grundfunktionen Ja, erweiterte Funktionen kosten 8,33€ pro Monat. Features siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade)|
 
 
 ### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
@@ -118,22 +118,32 @@ Bei der Anordnung der Fenster bietet Codepen viele Möglichkeiten. Einzelne Fens
 
 Der Benutzer kann entscheiden ob das Ergebnis der Instanzen in Echtzeit nach jeder Eingabe von Quellcode automatisch gerendert wird oder erst nach dem Druck auf einen enstprechenden Button.
 
-In der kostenpflichtigen Pro-Version werden noch weitere features angeboten. Weitere Informationen dazu unter [[http://blog.codepen.io/2013/09/23/ajax-codepen/]([http://blog.codepen.io/2013/09/23/ajax-codepen/](http://blog.codepen.io/2013/09/23/ajax-codepen/)
+In der kostenpflichtigen Pro-Version werden noch weitere Features angeboten. Weitere Informationen dazu unter [[http://blog.codepen.io/2013/09/23/ajax-codepen/]([http://blog.codepen.io/2013/09/23/ajax-codepen/](http://blog.codepen.io/2013/09/23/ajax-codepen/)
 
 ![image](images/screenshot_codepen.jpg)
 
 ##CSS DECK
-* [http://cssdeck.com](http://cssdeck.com)
-* Entwickler: [Rishabh](http://codetheory.in)
-* Von den Funktionen und Features sehr ähnlich wie JS Bin
-* keine Versionierungsfunktion vorhanden
-* Closed Source
-* Sharing auf Twitter, Facebook und Google+ möglich
-* keine Exportmöglichkeiten
-* komplett kostenlos
-* Instanzen können private gesetzt werden
-* kollaboratives Arbeiten ist möglich inklusive Kommentarfunktion / Chat
-* Codingprozess kann als 'Codecast' aufgenommen werden.
+| Website        | [http://cssdeck.com](http://cssdeck.com)  |
+| :------------- |:-------------| 
+| Entwickler      | Entwickler: [Rishabh](http://codetheory.in)|
+| Unterstützte Präprozessoren | SASS, SCSS, LESS, Stylus, Haml, Markdown, Slim, Jade, CoffeeScript |
+| Unterstützte Frameworks | jQuery, jQuery UI, AngularJS, Prototype, YUI, Ext JS, Dojo und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
+| Open Source | nein |
+| Kostenloas | Ja |
+
+
+### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
+In CSS Deck kann eine Instanz über eine eindeutige URL geshared werden oder nur das gerenderte Ergebnis freigegeben werden. Zudem ist eine Einbeddung als iFrame möglich und der Code kann auf Twitter, Facebook oder Google+ publiziert werden. 
+
+In CSS Deck ist kollaboratives arbeiten ohne entstehende Kosten möglich. Zusätzlich exisitert eine Chat- und Kommentarfunktion.
+
+### Weitere Funktionen
+Versionierung und das Forken von Instanzen wird von CSS Deck nicht unterstützt.
+
+Externes Javascript kann jedoch unter Angabe einer URL eingebettet werden und auch AJAX-Requests können realisiert werden.
+
+
+
 ![image](images/screenshot_cssdeck.jpg)
 
 ##Dabblet
