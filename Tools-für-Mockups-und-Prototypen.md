@@ -36,7 +36,8 @@ Entscheidet man sich doch für Axure, kann sich einer Vorherige Einarbeitung und
 
 
 **Testsetup**
-![image](images/axure/Axure2.png) ![image](images/axure/Axure1.png)
+![image](images/axure/Axure2.png) 
+![image](images/axure/Axure1.png)
 
 
 
@@ -71,7 +72,8 @@ Möchte man Funktionen im Mockup unterbringen, muss man sich mit der Verlinkung 
 Abschließend gesehen ist Quick´n´Dirty mit Balsamiq durchaus denkbar. Für das schnelle erstellen eines Mockups, der ohne viel Schnick Schnack ausgestattet ist, ist Balsamiq genau richtig. Man erkennt schnell was machbar ist, aber auch wo die Grenzen von Balsamiq liegen.
 
 **Testsetup**  
-
+![image](images/balsamiq/balsamiq1.png) 
+![image](images/axure/balsamiq2.png)
 
 
 Positiv  | Negativ
@@ -103,7 +105,8 @@ Alles in allem bietet Proto.io nur die Basics, aber diese nicht gut. Im Rahmen d
 
 
 **Testsetup**  
-
+![image](images/protoio/protoio1.png) 
+![image](images/protoio/protoio2.png)
 
 
 Positiv  | Negativ
@@ -132,7 +135,8 @@ Abschließend kann gesagt werden, dass Pencil sein Potenzial nicht voll ausschö
 
 
 **Testsetup**  
-
+![image](images/pencil/pencil1.png) 
+![image](images/pencil/pencil2.png)
 
 
 Positiv  | Negativ
@@ -163,7 +167,8 @@ In den Beispielen auf der Website, kann man sich von deutlich detaillierteren Pr
 
 
 **Testsetup**  
-
+![image](images/justinmind/justinmind1.png) 
+![image](images/justinmind/justinmind2.png)
 
 
 Positiv  | Negativ
@@ -193,7 +198,7 @@ Obwohl Antetype viele Funktionen bietet, überzeugt es im Test nicht.
 
 
 **Testsetup**  
-
+![image](images/antetype/antetype.png) 
 
 
 Positiv  | Negativ
@@ -222,7 +227,8 @@ Moqups bietet eine einfache Möglichkeit Mockups zu gestalten und verschiedene S
 
 
 **Testsetup**  
-
+![image](images/moqups/moqups1.png) 
+![image](images/moqups/moqups2.png)
 
 
 Positiv  | Negativ
@@ -254,7 +260,8 @@ Die guten Ansätzen verlieren sich schnell wieder, wenn man versuchen möchte se
 
 
 **Testsetup**  
-
+![image](images/foreui/foreui1.png) 
+![image](images/foreui/foreui2.png)
 
 
 Positiv  | Negativ
@@ -283,7 +290,8 @@ Alles in allem bietet UXPin viele Objekte und Funktionen und ist als Onlinetool 
 
 
 **Testsetup**  
-
+![image](images/uXPin/uXPin1.png) 
+![image](images/uXPin/uXPin2.png)
 
 
 Positiv  | Negativ
@@ -309,12 +317,6 @@ Kosten | Kostenlos
 Ein ganz anderes Konzept verfolgt Invisionapp. Invisionapp bietet die Möglichkeit eigene angefertigte Designs in klickbare Prototyp umzuwandeln. Dabei scheint der klickbare Prototyp nur ein Nebeneffekt des gesamten Konzepts zu sein. Multiuser wird in Invisionapp groß geschrieben. Weitere Benutzer können eingeladen werden, welche am gesamten Prototyp mitarbeiten können. Dabei geht es vor allem darum, den Prototypen zu verbessern in dem man Markierungen setzt und diese Kommentiert, dem Ersteller unabhängige Kommentare schreibt oder sich durch Invisonapp zueinander verbinden lässt, wenn man nicht über den Prototyp schreiben, sondern reden möchte.
 Sollten Probleme nicht durch Kommentare oder Gespräche zu lösen sein, bietet Invisionapp die Möglichkeit  das „Whiteboard“ zu nutzen. Alle eingeladenen Benutzer können in Echtzeit auf das Whiteboard zeichnen und so ihrem Problem genügend Ausdruck verleihen. 
 Ab von allen gängigen getesteten Tools, bieten Invisonapp eine Plattform zum Kommunizieren. Der eigene Prototyp gerät etwas in den Hintergrund und kann auch nicht auf Invisonapp verändert werden. Hat man Bildbearbeitungsprogramme oder andere Tools zur Hand, bietet Invisonapp die notwendige  kostenlose Ergänzung zu einem klickbaren Prototypen.
-
-
-
-
-
-**Testsetup**  
 
 
 
