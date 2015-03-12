@@ -36,7 +36,7 @@ Entscheidet man sich doch für Axure, kann sich einer Vorherige Einarbeitung und
 
 
 **Testsetup**
-![image](wiki/images/axure/screenshot_axure1.png)
+![image](images/axure/screenshot_axure1.png)
 
 
 Positiv  | Negativ
