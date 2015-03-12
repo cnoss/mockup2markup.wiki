@@ -41,7 +41,9 @@ Entscheidet man sich doch für Axure, kann sich einer Vorherige Einarbeitung und
 
 
 
-**Bewertung**
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
  Multiuser| Lange Einarbeitungszeit
@@ -76,7 +78,10 @@ Abschließend gesehen ist Quick´n´Dirty mit Balsamiq durchaus denkbar. Für da
 ![image](images/balsamiq/balsamiq1.png) 
 ![image](images/axure/balsamiq2.png)
 
-**Bewertung**
+
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
  Schneller Einstieg| Nur Verlinkungen möglich
@@ -109,7 +114,10 @@ Alles in allem bietet Proto.io nur die Basics, aber diese nicht gut. Im Rahmen d
 ![image](images/protoio/protoio1.png) 
 ![image](images/protoio/protoio2.png)
 
-**Bewertung**
+
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
  Relativ viele Funktionen| Wenig Objekte 
@@ -139,7 +147,10 @@ Abschließend kann gesagt werden, dass Pencil sein Potenzial nicht voll ausschö
 ![image](images/pencil/pencil1.png) 
 ![image](images/pencil/pencil2.png)
 
-**Bewertung**
+
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
 Open Source | Schlechte Umsetzung im Detail
@@ -171,7 +182,10 @@ In den Beispielen auf der Website, kann man sich von deutlich detaillierteren Pr
 ![image](images/justinmind/justinmind1.png) 
 ![image](images/Justinmind/justinmind2.png)
 
-**Bewertung**
+
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
 Viele Objekte | In jedem Fall mit Kosten verbunden
@@ -201,7 +215,10 @@ Obwohl Antetype viele Funktionen bietet, überzeugt es im Test nicht.
 **Testsetup**  
 ![image](images/antetype/antetype.png) 
 
-**Bewertung**
+
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
 Viele Objekte | Hält nicht das, was es verspricht
@@ -231,7 +248,10 @@ Moqups bietet eine einfache Möglichkeit Mockups zu gestalten und verschiedene S
 ![image](images/moqups/moqups1.png) 
 ![image](images/moqups/moqups2.png)
 
-**Bewertung**
+
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
  Übersichtlich | Speichern & xport nur mit Anmeldung
@@ -264,7 +284,10 @@ Die guten Ansätzen verlieren sich schnell wieder, wenn man versuchen möchte se
 ![image](images/foreui/foreui1.png) 
 ![image](images/foreui/foreui2.png)
 
-**Bewertung**
+
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
 Verstellbare Skins | Keine Funktionen
@@ -294,7 +317,10 @@ Alles in allem bietet UXPin viele Objekte und Funktionen und ist als Onlinetool 
 ![image](images/uXPin/uXPin1.png) 
 ![image](images/uXPin/uXPin2.png)
 
-**Bewertung**
+
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
  Viele Objekte |  Nur mit Anmeldung nutzbar
@@ -320,7 +346,10 @@ Sollten Probleme nicht durch Kommentare oder Gespräche zu lösen sein, bietet I
 Ab von allen gängigen getesteten Tools, bieten Invisonapp eine Plattform zum Kommunizieren. Der eigene Prototyp gerät etwas in den Hintergrund und kann auch nicht auf Invisonapp verändert werden. Hat man Bildbearbeitungsprogramme oder andere Tools zur Hand, bietet Invisonapp die notwendige  kostenlose Ergänzung zu einem klickbaren Prototypen.
 
 
-**Bewertung**
+
+**Bewertung**  
+
+
 Positiv  | Negativ
 ------------- | -------------
  Multiuser |  Es kann nur mit vorgefertigten Designs gearbeitet werden
