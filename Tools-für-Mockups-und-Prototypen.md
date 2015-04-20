@@ -1,4 +1,4 @@
-<p style="color:red">Die Bewertungen zu den einzelnen Tools sind leider zu unkonkret. Hier wäre es gut wenn man noch dazu schreibt, welche Funktionen aus dem Test-Setup umsetzbar waren und welche nicht. Und was eher kompliziert und was eher einfach umsetzbar war.</p>
+`Die Bewertungen zu den einzelnen Tools sind leider zu unkonkret. Hier wäre es gut wenn man noch dazu schreibt, welche Funktionen aus dem Test-Setup umsetzbar waren und welche nicht. Und was eher kompliziert und was eher einfach umsetzbar war.`
 <p style="color:red">Es wird oft von 'Grundfunktionen' oder 'Basics gesprochen'. Es wird jedoch nirgendwo definiert oder darauf eingegangen, was diese konkret beinhalten.</p>
 <p style="color:red">Alle URLs bitte als klickbare Links einbinden.</p>
 <p style="color:red">Bei den Bewertungen wird immer von vielen oder wenigen Objekten geredet. Hier ist nicht klar was dameint gemeint ist.</p>
