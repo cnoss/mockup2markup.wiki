@@ -3,6 +3,7 @@
 * Alle URLs bitte als klickbare Links einbinden.
 * Bei den Bewertungen wird immer von vielen oder wenigen Objekten geredet. Hier ist nicht klar was dameint gemeint ist.
 * Die Formulierungen sind teilweise zu umgangssprachlich, subjektiv und unkonkret. Bitte noch mal gewissenhaft drüber lesen. Einige Stellen habe ich markiert und kommentiert.
+* Ein Fazit mit einer Empfehlung für ein Tool wäre als Ergänzung noch hilfreich.
 
 
 # Prototyping-Tools.
