@@ -2,7 +2,7 @@
 In diesem Artikel geht es um die Analyse und den Vergleich von Communitys, Plattformen, Portalen und Tools, die im Entwicklungsprozess des Frontends von web-basierten Anwendungen eine Rolle spielen können.
 
 ##Code-Playgrounds
-Eine Art von Tools, die relevant sind und bei Webentwicklern immer beliebter werden, sind die sogenannten Code-Playgrounds. Ein Code-Playground ist ein Online-Dienst, der es ermöglicht Code direkt im Browser zu schreiben und auszuführen. Ein zusätzlicher Webserver, lokaler Editor oder eine Entwicklungsumgebung werden foglich nicht benötigt. Das heißt es fallen auch die Arbeitsschritte weg, die benötigt werden um Code lokal oder auf einem entfernten Server auszuführen. Wie z.B. die Konfiguration von Webserver und Entwicklungsumgebung, das Erstellen der Dateien in denen gecoded wird oder das Herunterladen und/oder die Einrichtung von Frameworks und Libraries.
+Eine Art von Tools, die relevant sind und bei Webentwicklern immer beliebter werden sind die sogenannten Code-Playgrounds. Ein Code-Playground ist ein Online-Dienst, der es ermöglicht Code direkt im Browser zu schreiben und auszuführen. Ein zusätzlicher Webserver, lokaler Editor oder eine Entwicklungsumgebung werden dabei nicht benötigt. Das heißt es fallen auch die Arbeitsschritte weg, die benötigt werden um Code lokal oder auf einem entfernten Server auszuführen. Wie z.B. die Konfiguration von Webserver und Entwicklungsumgebung, das Erstellen der Dateien in denen gecoded wird oder das Herunterladen und/oder die Einrichtung von Frameworks und Libraries.
 
 Die meisten Playgrounds können kostenlos verwendet werden. Zum Teil bieten diese gegen Bezahlung Premiumdienste an. In der Regel kann der entwickelte Code über eine eindeutige URL geteilt, in andere Webseiten eingebettet werden oder von anderen Nutzern "geforkt" werden.  
 
@@ -38,7 +38,7 @@ Recherchiert man über die Suchmaschine Google nach den Stichworten "code playgr
 | Unterstützte Präprozessoren | CoffeScript, SCSS |
 | Unterstützte Frameworks | über 30 Stück unter anderem DOJO, Processing, jQuery, Mootools und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
 | Open Source | nein |
-| Kostenloas | Ja |
+| Kostenlos | Ja |
 
 ### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
 Die Sharingfunktionen von JS Fiddle sind breit gefächert. So kann der komplette Code über eine URL geshared werden oder nur das gerenderte Ergebnis. Zudem kann eine Instanz auf Facebook oder Twitter publiziert werden oder via iFrame eingebettet werden, welches mit unterschiedlichen Parametern noch konfiguriert werden kann. Hierzu gibt es auf [http://doc.jsfiddle.net/use/embedding.html](http://doc.jsfiddle.net/use/embedding.html) eine Dokumentation. Einzelne Instanzen können auch von anderen Nutzern geforkt werden.
@@ -66,9 +66,9 @@ Des Weiteren kann exterens JavaScript unter Angabe einer URL eingebettet werden 
 | :------------- |:-------------| 
 | Entwickler      | [https://github.com/jsbin/jsbin/graphs/contributors](https://github.com/jsbin/jsbin/graphs/contributors)s|
 | Unterstützte Präprozessoren | Less, Myth, SASS, SCSS, Stylus, Jade |
-| Unterstützte Frameworks | über 30 Stück unter anderem DOJO, Processing, jQuery, Mootools und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
+| Unterstützte Frameworks |über 30 Stück unter anderem DOJO, Processing, jQuery, Mootools und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
 | Open Source | ja [https://github.com/jsbin/jsbin/](https://github.com/jsbin/jsbin/) |
-| Kostenloas | Grundfunktionen Ja, erweiterte Funktionen kosten 8€ pro Monat. Features siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade) |
+| Kostenlos | Grundfunktionen Ja, erweiterte Funktionen kosten 8€ pro Monat. Features siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade) |
 
 ### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
 Wie bei JS Fiddle kann der komplette Code über eine URL geshared werden, oder nur das gerenderte Ergebnis. Eine Einbettung als iFrame ist auch möglich, jedoche kein Publikation via Twitter oder Facebook. Stattdessen kann der Code als GitHub Gist exportiert und damit anderen Nutzern zur Verfügung gestellt werden. Jedes Gist kann von anderen Nutzern kommentiert und über die "Star-Function" bewertet werden. Da jedes Gist ein eigenes Repository darstellt, stehen hier alle Funktionen die Git-Repositories bieten (forken, klonen, Versionierung etc.) zur Verfügung.  
@@ -91,23 +91,23 @@ In der kostenpflichtigen Pro-Version werden noch weitere features angeboten. Wei
 ![image](images/screenshot_js_bin.jpg)
 
 ##Codepen
-| Website        | [http://codepen.io](http://codepen.io  |
+| Website        | [http://codepen.io](http://codepen.io)  |
 | :------------- |:-------------| 
 | Entwickler      | [Piotr Zalewa](http://webdev.zalewa.info) und [Oskar Krawczyk](https://twitter.com/oskar)|
 | Unterstützte Präprozessoren | SASS, SCSS, LESS, Stylus, Haml, Markdown, Slim, Jade, CoffeeScript, |
 | Unterstützte Frameworks | jQuery, jQuery UI, AngularJS, Prototype, YUI, Ext JS, Dojo und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
 | Open Source | nein |
-| Kostenloas | Grundfunktionen Ja, erweiterte Funktionen kosten 8,33€ pro Monat. Features siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade)|
+| Kostenlos | Grundfunktionen Ja, erweiterte Funktionen kosten 8,33€ pro Monat. Features siehe [https://jsbin.com/upgrade](https://jsbin.com/upgrade)|
 
 
 ### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
 
-Ein Codepen kann über eine eindeutige URL geshared werden. Die Einbettung als iFrame ist nicht möglich, dafür kann der Code auf Twitter, Facebook oder Google+ publiziert werden. Ein Export als GitHub Gist ist möglich. Welche Vorteile das bringt wird in dem Kapitel zu JS Bin erläutert
+Ein Codepen kann über eine eindeutige URL geshared werden. Die Einbettung als iFrame ist nicht möglich, dafür kann der Code auf Twitter, Facebook oder Google+ publiziert werden. Ein Export als GitHub Gist ist möglich. Welche Vorteile das bringt wird in dem Kapitel zu JS Bin erläutert.
 Einzelnen Instanzen könen nach dem ersten Speichern  von anderen Nutzern geforkt werden.
 
 Kollaboratives Arbeiten ist mit Codepen erst in der kostenpflichtigen Version möglich. 
 
-Eine Kommentar oder Bewertungsfunktion von erstellten Instanzen ist, zumindest in der kostenlosen Version nicht möglich. Allerdings können die exportieren GitHub Ghists kommentiert und bewertet werden. Ob es entsprechende funktionen auch bei den kostenpflichtigen Version möglich ist, konnte nicht getestet werden.
+Eine Kommentar oder Bewertungsfunktion von erstellten Instanzen ist, zumindest in der kostenlosen Version nicht möglich. Allerdings können die exportieren GitHub Gists kommentiert und bewertet werden. Ob es entsprechende funktionen auch bei den kostenpflichtigen Version möglich ist, konnte nicht getestet werden.
 
 ### Weitere Funktionen
 Codepen bietet bietet keine integrierte Versionierung.
@@ -123,13 +123,13 @@ In der kostenpflichtigen Pro-Version werden noch weitere Features angeboten. Wei
 ![image](images/screenshot_codepen.jpg)
 
 ##CSS DECK
-| Website        | [http://cssdeck.com](http://cssdeck.com)  |
+| Website        |http://cssdeck.com](http://cssdeck.com)  |
 | :------------- |:-------------| 
 | Entwickler      | Entwickler: [Rishabh](http://codetheory.in)|
 | Unterstützte Präprozessoren | SASS, SCSS, LESS, Stylus, Haml, Markdown, Slim, Jade, CoffeeScript |
-| Unterstützte Frameworks | jQuery, jQuery UI, AngularJS, Prototype, YUI, Ext JS, Dojo und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden.
+| Unterstützte Frameworks | jQuery, jQuery UI, AngularJS, Prototype, YUI, Ext JS, Dojo und AngularJS. Üder das Dropdown kann jedoch immer nur ein Framework ausgewählt und genutzt werden. |
 | Open Source | nein |
-| Kostenloas | Ja |
+| Kostenlos | Ja |
 
 
 ### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
@@ -147,90 +147,72 @@ Externes Javascript kann jedoch unter Angabe einer URL eingebettet werden und au
 ![image](images/screenshot_cssdeck.jpg)
 
 ##Dabblet
-* Funktionsumfang im Vergleich zu den anderen Code-Playgrounds eingeschränkter
-* Open Source. Code ist auf GitHub gehostet unter [https://github.com/LeaVerou/dabblet](https://github.com/LeaVerou/dabblet)
-* JS-Unterstützung ist noch im Alpha-Stadium
-* Keine Versionierungsfunktion
-* Keine Unterstützung durch externen Bibliotheken oder Prärpozessoren
-* Keine Sharing- oder Exportfunktion
-* kollaboratives Arbeiten nicht möglich
-* Codevalidierung über externe Dienste
-* HTML, CSS und JS kann nicht zur gleichen Zeit angezeigt werden
-* Kostenlos
+
+| Website        | [http://dabblet.com](http://dabblet.com)  |
+| :------------- |:-------------| 
+| Entwickler      | siehe [https://github.com/LeaVerou/dabblet/graphs/contributors](https://github.com/LeaVerou/dabblet/graphs/contributors)|
+| Unterstützte Präprozessoren | keine |
+| Unterstützte Frameworks | keine |
+| Open Source | ja [https://github.com/LeaVerou/dabblet](https://github.com/LeaVerou/dabblet)|
+| Kostenloss | ja|
+
+
+
+### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
+
+Eine Dabblet-Instanz kann über eine eindeutige URL geshared werden. Bis auf den Export via Github Gist bietet Dabblet jedoch keine weiteren Export- und Einbettungsmöglichkeiten.
+
+Kollaboratives Arbeiten ist mit Dabblet nicht möglich und Kommentar- und Bewertungsfunktionen sind nur über den Umweg via GitHub Gist möglich.
+
+Eine Kommentar oder Bewertungsfunktion von erstellten Instanzen ist, zumindest in der kostenlosen Version nicht möglich. Allerdings können die exportieren GitHub Gists kommentiert und bewertet werden. Ob es entsprechende funktionen auch bei den kostenpflichtigen Version möglich ist, konnte nicht getestet werden.
+
+### Weitere Funktionen
+Der Funktionsumfang von Dabblet ist sehr eingeschränkt. Es existiert keine Versionierungsfunktion und es werden keine Präpozessoren und Frameworks unterstützt.
+
+Eine Einbettung von externem Javascript ist nicht möglich und generell ist die Unterstützung von Javascript eingeschränkt und befindet sich zur Zeit im Alphastadium.
+
+Das Interface wirkt nicht sehr durchdacht und unbersichtlich. Die Beschriftung der Buttons zum Ein- und Ausblenden der einezelnen Bereiche ist verwirrend.
+
 ![image](images/screenshot_dabblet.jpg)
 
 ##Liveweave
-* [http://liveweave.com](http://liveweave.com)
-* Entwickler: [Amit Sen](http://amitavasen.com/)
-* Closed Source
-* Von den Funktionen und Features sehr ähnlich wie JS Bin
-* Unterstützt JS, CSS und HTML
-* Keine Unterstützung durch Präprozessoren
-* Einbindung zahlreicher Frameworks
-* Closed Source
-* Autocompletion bei HTML, CSS und JS
-* Live-Validierung
-* Umschalter Livemode ein/aus
-* Echtzeitcollaboration inklusive Audio-Chat und Nachrichten-Chat
-* Kostenlos
-* keine Versionierung
-* Exportfunktion: Code ist als HTML- oder Zip-File downloadbar
-* keine Sharhingfunktion
+
+
+| Website        | [http://liveweave.com](http://liveweave.com)  |
+| :------------- |:-------------| 
+| Entwickler      | [Amit Sen](http://amitavasen.com|
+| Unterstützte Präprozessoren | keine |
+| Unterstützte Frameworks | jQuery, jQuery UI, AngularJS, Prototype, YUI, Ext JS, Dojo und AngularJS. |
+| Open Source | Nein|
+| Kostenloss | ja|
+
+
+### Sharingfunktionen, Kollaboration, Feedback- und Kommentarfunktionen
+Wie bei den anderen Codeplaygrounds auch, kann eine Instanz über eine eindeutige URL geshared werden.
+Liveweave. Einbettungsmöglichkeiten der Instanzen werden nicht angeboten, dafür kann der Code als einzelne HTML-Datei heruntergeladen werden. In dieser ist auch das CSS und Javascript der Liveweave-Instanz eingebettet.
+Zudem kann der Code auch als ZIP-Datei heruntergeladen werden in welcher separate Dateien für das HTML, CSS und Javascript enthalten sind.
+
+Kollaboratives arbeiten ist mit Liveweave ohne größeren Aufwand möglich. Hierzu muss nur eine spezielle URL, die vom System generiert wird, an die Kollaboraten weitergegeben werden. Als weitere Funktionen stehen ein Chat und Audio-Chat zur Verfügung.
+
+Kommentar- oder Bewertungsfunktionen stehen nicht zur Verfügung.
+
+### Weitere Funktionen
+Liveweave bietet keine integrierte Versionierung, die genauso funktionert wie bei JS Fiddle.
+
+Dafür bietet Liveweave als einziges Tool einen Generator für Blindtexte und unterschiedliche Generatoren für CSS3 mit WYSIWYG-Funktionen. Beispielsweise für aberundete Ecken, Transformationen, Farbverläufe und Mehrspaltensatz. 
+  
+Für die Anordnung der Fenster existieren vier vorgegebene Layouts, zudem kann die Größe der Fenster angepasst werden.
+
+Externes JavaScript kann unter Angabe einer URL eingebettet werden. 
+
+Das gerenderte Ergebnis kann entwerder in Echtzeit angezeigt werden oder erst nach Betätigung eines Knopfes. Zwischen den beiden Modis kann beliebig umgeschaltet werden.
+
+
 ![image](images/screenshot_liveweave.jpg)
 
 ***
 
-* Google Suche
-  * Suchbegriffe: online design collaboration
-  * Vergleich von tools für Online-Kollaboration speziell für Designer
-  [http://www.creativebloq.com/design/online-collaboration-tools-912855](http://www.creativebloq.com/design/online-collaboration-tools-912855) - vom 11.06.2014
-  
-  
-##Trello
-* Projektmanagement-Tool
-* Kostenlos
-* Eventuell für den redaktionellen Prozess geeignet
-* Projekte werden in sogenannten Boards verwaltet
-* ein Board enthält mehrere Listen, vergleichbar mit Aufgabenlisten
-* eine Liste enthält mehrere Karten, vergleichbar mit einer Aufgabe
-* Zu jeder Karte kann von jedem Teammitglied kommentiert werden
-* Zu jeder Karte können mehrere Checklisten erstellt werden
-* Zu jeder Karte können mehrere Anhänge vom lokalen Rechner, via Google Drive, Dropbox, Box und One Drive oder URL hinzugefügt werden 
 
-##flatsies
-* [http://flatsi.es](http://flatsi.es)
-* Tool für Designer zum Sharen von Konzepten
-* Ich habe leider keine Möglichkeit gefunden mich zu registrieren. Demnach konnte ich das Tool nicht testen
-* Zur Verwaltung von bis zu vier Projekten kostenlos.
-
-##Yammer
-* [https://www.yammer.com](https://www.yammer.com)
-* Soziales Netzwerk für Unternehmen
-
-#Red Pen
-* [https://redpen.io](https://redpen.io)
-* Tool für Designer zum Sharen von Konzepten
-* User Designentwürfe an definierten Stellen im Bild kommentieren (das geht auch ohne Anmeldung)
-* Es können ausschließlich Bilddateien hochgeladen werden
-* Tool für Designer zum Sharen von Konzepten
-* $20/month for 5 projects.
-
-* Google Suche
-	* Suchbegriffe: Alternative to stackoverflow
-	* Treffer: [http://www.quora.com/Is-there-an-open-source-alternative-to-StackOverflow-I-can-use-for-internal-Q-A](http://www.quora.com/Is-there-an-open-source-alternative-to-StackOverflow-I-can-use-for-internal-Q-A)
-# Question-answer systems	
-#stackoverflow
-
-#QSQA
-* open source
-
-# Answerhub
-* von den Entwicklern von QSQA
-* Variante von QSQA für professionelle user
-* Ermöglicht das Erstellen einer eigenen Online-Community
-* Zielgruppe: Softwareentwickler und Webdesigner
-* nicht kostenlos
-* durch Plugins erweiterbar
 
 
 
