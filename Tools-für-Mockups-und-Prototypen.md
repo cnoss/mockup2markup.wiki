@@ -84,8 +84,8 @@ Die im Testsetup geforderte Funktion, konnte mit dem Workaround des Verlinkens v
 Abschließend gesehen ist eine Quick´n´Dirty-Gestaltung mit Balsamiq möglich. Für das schnelle Gestalten eines Mockups, welcher ohne viel "Schnick Schnack" ausgestattet ist, ist Balsamiq genau richtig. Man erkennt zügig was machbar ist, aber auch wo die Grenzen von Balsamiq liegen.
 
 **Testsetup**  
-![image](images/balsamiq/balsamiq1.png) 
-![image](images/balsamiq/balsamiq2.png)
+![image](images/balsamiq/Balsamiq1.png) 
+![image](images/balsamiq/Balsamiq2.png)
 
 
 **Bewertung**  
