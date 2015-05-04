@@ -191,7 +191,7 @@ In den Beispielen auf der Website, kann man sich von deutlich detaillierteren Pr
 
 **Testsetup**  
 ![image](images/justinmind/justinmind1.png) 
-![image](images/justinmind/justinmind2.png)
+![image](images/justinmind/Justinmind2.png)
 
 
 **Bewertung**  
