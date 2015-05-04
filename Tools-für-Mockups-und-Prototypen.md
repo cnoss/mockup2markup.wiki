@@ -362,7 +362,7 @@ Neben dem Verlinken von verschiedenen Designs, bieten Invisonapp eine Plattform 
 **Pictures**  
 ![image](images/invisionapp/InvisionApp1.png) 
 
-(Das Erste Bild zeigt die Oberfläche nach dem Öffnen eines vorab angefertigten Layout.)
+(Das Erste Bild zeigt die Oberfläche nach dem Öffnen eines vorab angefertigten Layouts.)
 
 ![image](images/invisionapp/InvisionApp2.png)
 
