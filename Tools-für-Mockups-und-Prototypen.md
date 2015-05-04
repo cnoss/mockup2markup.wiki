@@ -294,8 +294,8 @@ Nicht nur die wenigen Objekte die ForeUI anbietet führen dazu, dass ForeUI in d
 
 
 **Testsetup**  
-![image](images/foreui/foreui1.png) 
-![image](images/foreui/foreui2.png)
+![image](images/foreUI/foreUI1.png) 
+![image](images/foreUI/foreUI2.png)
 
 
 **Bewertung**  
