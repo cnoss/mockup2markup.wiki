@@ -173,7 +173,7 @@ Viele Objekte | Wenig Eigenschaften für Objekte
 ### Justinmind
 ***
 
-Website  | http://www.justinmind.com/
+Website  | www.justinmind.com/
 :------------- | :-------------
 Plattform  | Windows, Mac
 Erscheinungsjahr  | 2014
@@ -190,7 +190,7 @@ In den Beispielen auf der Website, kann man sich von deutlich detaillierteren Pr
 
 **Testsetup**  
 ![image](images/justinmind/justinmind1.png) 
-![image](images/Justinmind/justinmind2.png)
+![image](images/justinmind/justinmind2.png)
 
 
 **Bewertung**  
