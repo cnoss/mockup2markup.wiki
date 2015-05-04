@@ -87,6 +87,7 @@ Abschließend gesehen ist eine Quick´n´Dirty-Gestaltung mit Balsamiq möglich.
 ![image](images/balsamiq/balsamiq1.png) 
 ![image](images/balsamiq/balsamiq2.png)
 
+
 **Bewertung**  
 
 
