@@ -1,23 +1,25 @@
-* Die Bewertungen zu den einzelnen Tools sind zu unkonkret. Hier wäre es gut wenn man noch dazu schreibt welche Funktionen aus dem Test-Setup umsetzbar waren und welche nicht. Und was eher kompliziert und was eher einfach umsetzbar war.
-* Es wird oft von 'Grundfunktionen' oder 'Basics gesprochen'. Es wird jedoch nirgendwo definiert oder darauf eingegangen, was diese konkret beinhalten.
-* Alle URLs bitte als klickbare Links einbinden.
-* Bei den Bewertungen wird immer von vielen oder wenigen Objekten geredet. Hier ist nicht klar was dameint gemeint ist.
-* Die Formulierungen sind teilweise zu umgangssprachlich, subjektiv und unkonkret. Bitte noch mal gewissenhaft drüber lesen. Einige Stellen habe ich markiert und kommentiert.
-* Ein Fazit mit einer Empfehlung für ein Tool wäre als Ergänzung noch hilfreich.
-
-
 # Prototyping-Tools.
 
 Im Rahmen des Projekts Mockup2Markup, wurde in einer kurzen Recherche verschiedene Tools für die Erstellung von Mockups und Prototypen ausgesucht.  
 Alle aufgelisteten Tools wurden kurz durch ein Setup getestet, beschrieben und bewertet. 
-In den einzelnen Tests wurde durch das vorher festgelegte Setup versucht, eine vergleichbare Basis für eine Bewertung zu schaffen. Es wurde in den Tests darauf geachtet, ob verschiedene Objekte mit unterschiedlichen Eigenschaften, sowie Funktionen für einen klickbaren Prototypen mit dem Tool umsetzbar sind, um anhand der Umsetzung des Testsetups eine erste Bewertung erstellen zu können.  
+In den einzelnen Tests wird durch das vorher festgelegte Setup versucht, eine vergleichbare Basis für eine Bewertung zu schaffen. Es wurde in den Tests darauf geachtet, ob verschiedene Objekte mit unterschiedlichen Eigenschaften, sowie Funktionen für einen klickbaren Prototypen mit dem Tool umsetzbar sind, um anhand der Umsetzung des Testsetups eine erste Bewertung erstellen zu können.  
 Innerhalb der Durchführung wurde deutlich, dass Tools wie Axure oder Justmind deutlich fortgeschrittener sind, als viele weitere Tools. Eine ausführliche Bewertung dieser fortgeschrittenen Tools würde eine deutlich intensivere Auseinandersetzung erfordern, welche in diesem Projekt nicht möglich ist. 
 
 
 ## Testsetup
-Das Testsetup beinhaltet eine Kalenderseite eines fiktiven Kalenders mit verschiedenen Eigenschaften.  
-Dabei soll es möglich sein, ein neues Ereignis zu erstellen, welches einem beliebigen Tag des Monats zugewiesen wird.  
-Im besten Fall öffnet sich ein Popup-Fenster in dem das Ereignis eingetragen werden kann. Das Erstellen des Ereignisses kann bestätigt oder abgebrochen werden. 
+Das Testsetup beinhaltet eine Kalenderseite eines fiktiven Kalenders mit verschiedenen Eigenschaften und Funktionen.  
+Die Objekte die das Tool dem Benutzer zu Verfügung stellt, benötigen verschiedene Eigenschaften, um die Mockups oder Prototypen gestalten zu können. Die Eigenschaften der Objekte sollen es dem Benutzer ermöglichen den Hintergrund Farblich zu gestalten, sowie die Boarder in ihrer der Dicke oder ihrer Farbe anzupassen. Ebenfalls sollte es möglich sein, die Breite und Höhe der Objekte beliebig zu ändern. Können Schatten der Objekte eingestellt und angepasst werden, ist dies bereits eine erweiterte Eigenschaft.
+
+Neben den Eigenschaften der Objekte, muss das Tool dem Benutzer ermöglichen verschiedene Funktionen anzuwenden. Eine Funktion des Tools kann schon die Möglichkeit sein, eine Verlinkung auf ein Objekt zu legen, welche auf ein anderes Objekt oder ein anderes, im Tool erstelltes Design zeigt. In fortgeschrittenen Tools muss es möglich sein, mehr als eine Verlinkung zu setzen. Der Benutzer sollte zwischen verschiedenen Funktionen zum Auslösen einer Aktion auswählen können, die in der Vorschau des Tools getestet werden können. 
+Im erstellten Testsetup der einzelnen Tools äußerten sich die genannten Aspekte wie folgt: Der Kalender besitzt verschiedene Objekte, die mit den verschiedenen beschriebenen Eigenschaften verändert werden, sofern das Tool die Eigenschaften bereitstellt. 
+Damit eine Verlinkung gesetzt werden kann, werden zwei Fenster mit verschiedenen Inhalten erstellt. Die Verlinkung öffnet im besten Fall das zweite Fenster. Besitzt das Tool die Möglichkeit zum setzen von Variablen, kann in eine Eingabezeile eine Notiz eingetragen werden, die auf ein weiteres Objekt übertragen wird. Diese Funktion, ist als eine erweiterte Funktion anzusehen und zeichnet das Tool in seinem Funktionsumfang aus. 
+
+## Objekte
+Alle getesteten Tools stellen dem Benutzer eine variierende Anzahl an Objekte zu Verfügung, die zum Gestalten des Mockup bzw. Prototypen genutzt werden können. 
+Damit eine Bewertung anhand der Objekte stattfinden kann, wird vorab die Menge an Objekten definiert. 
+
+Wenige Objekte: 0 – 80
+Viele Objekte: 80 - 1000
 
 
 ## Tools
@@ -38,16 +40,15 @@ Kosten |289$ - 589$ (Für Studenten/Lehrende Kostenlos)
 
 Axure bietet umfängliche Funktionen für einen einfachen, bis zu einem funktionalen Prototypen, der mit nahezu alle Funktionen des späteren Produkts ausgestattet werden kann. 
 Mit den Erwartungen an einen hochwertigen Prototyp, beginnt man mit dem ersten Entwurf und wird schnell auf den Boden der Tatsachen zurückgeholt. So umfänglich die Funktionsmöglichkeiten von Axure sind, so schwierig sind sie auch zu finden und einzusetzen. Quick´n´Dirty ist als Anfänger mit Axure nicht möglich. Um einen ersten Prototypen erstellen zu können, müssen die Funktionen mit Hilfe verschiedener, von Axure angebotenen Tutorials erarbeitet und später angewandt werden. Für das einmalige und schnelle Erstellen eines einfachen Prototyps ohne vorherige Erfahrungen mit Axure, sollte demnach abgesehen werden. Benötigt man weiterführende Funktionen, die mit dem Prototyp einhergehen sollen, kann sich jedoch die Einarbeitung in Axure lohnen. 
-Möchte man ein responsives Design in den Prototyp mit einfließen lassen, bietet Axure die Möglichkeit der adaptive View. Auf der Basis eines Smartphones oder Tabletts können einzelne Designs kreiert werden, die in der Preview je nach Skalierung des Browsers erscheinen.  
-Alles in allem Bietet Axure alle Funktionen die benötigt werden. Es ist für Einsteiger mit dem Wunsch eines einmaligen und schnellen Prototyps jedoch nicht geeignet. 
-Entscheidet man sich doch für Axure, kann sich einer vorherige Einarbeitung und das aufmerksame Durcharbeiten der Tutorials lohnen.  
+Damit der angelegte Prototype auch responsive gestaltet werden kann, bietet Axure die Möglichkeit der adaptive View. Auf der Basis eines Smartphones oder Tabletts können einzelne Designs kreiert werden, die in der Preview je nach Skalierung des Browsers erscheinen.  
+Axure bietet alle Funktionen die benötigt werden, um das Testsetup umsetzen zu können. Darüber hinaus war eine Umsetzung mit Hilfe von Variablen, die das Testsetup für den Benutzer interaktiver gestalten, möglich. Eingaben des Benutzers werden im Prototypen verarbeitet und können mit dem Einsatz von den angebotenen Funktionen nach weiteren Benutzereingaben wieder angezeigt werden.  
+Für den Einsteiger mit dem Wunsch eines einmaligen und schnellen Prototyps ist Axure ungeeignet. 
+Entscheidet man sich doch für Axure, kann sich einer vorherige Einarbeitung und das aufmerksame Durcharbeiten der Tutorials lohnen.  (www.axure.com/tutorials)
 
 
 **Testsetup**
 ![image](images/axure/Axure2.png) 
 ![image](images/axure/Axure1.png)
-
-`Ein Link zu den Tutorials wäre hilfreich`
 
 
 **Bewertung**  
@@ -55,13 +56,11 @@ Entscheidet man sich doch für Axure, kann sich einer vorherige Einarbeitung und
 
 Positiv  | Negativ
 ------------- | -------------
- Multiuser| Lange Einarbeitungszeit
+ Kollaboratives Arbeiten| Lange Einarbeitungszeit
  Breite Auswahl an Kombinationsmöglichkeiten| Unübersichtlich
  Viele Funktionen|
- Viele Objekte `was bedeutet das?` |
+ Viele Objekte |
  Onlinehilfen von Axure|
-
-`Die Bewertungen sind leider zu unkonkret. Hier wäre es gut wenn man noch dazu schreibt, welche Funktionen aus dem Setup umsetzbar waren und welche nicht. Das gilt auch für die anderen Tools`
 
 
 
@@ -80,23 +79,21 @@ Kosten | 79$
   
 **Review**  
 Balsamiq bietet grundlegende Komponenten zum Gestalten eines Mockups und erweckt den Eindruck eines "hand drawn Designs". Die Auswahl einer anderen Gestaltungsart  ist jedoch nicht möglich.  
-Der Einstieg in Balsamiq gelingt schnell und einfach. Durch die Menüleiste im oberen Bereich des Fensters, in dem alle Komponenten zum Erstellen des Mockups zu finden sind, bekommt man rasch einen ersten Eindruck was mit Balsamiq möglich ist. Hat man das Gefühl das viele Objekte gegeben sind, stößt man bei den Eigenschaften dieser schnell an die Grenzen. Nur die nötigsten Eigenschaften sind gegeben, spezifischere Gestaltungen der Objekte sind nicht möglich.  `Was bedeutet das konkret, dass spezifisches Gestalten der Objekte nicht möglich ist? `Möchte man Funktionen im Mockup unterbringen, muss man sich mit der Verlinkung einzelner Layouts zufrieden geben. Auch ist die Möglichkeit für ein responsive Design in Balsamiq nicht gegeben.  
-Abschließend gesehen ist Quick´n´Dirty-Gestaltung mit Balsamiq durchaus denkbar. Für das schnelle Erstellen eines Mockups, das ohne viel "Schnick Schnack" ausgestattet ist, ist Balsamiq genau richtig. Man erkennt schnell was machbar ist, aber auch wo die Grenzen von Balsamiq liegen.
+Der Einstieg in Balsamiq gelingt schnell und einfach. Durch eine Menüleiste im oberen Bereich des Fensters, in dem alle Komponenten zum Erstellen des Mockups zu finden sind, bekommt man rasch einen ersten Eindruck welche Möglichkeiten Balsamiq bietet. Hat man das Gefühl das viele Objekte gegeben sind, stößt man bei den Eigenschaften dieser schnell an die Grenzen. Nur die nötigsten Eigenschaften sind gegeben, erweiterte Gestaltungen der Objekte sind nicht möglich. Möchte man Funktionen im Mockup unterbringen, muss man sich mit der Verlinkung einzelner Layouts zufrieden geben. Auch ist die Möglichkeit eines responsive Designs in Balsamiq nicht gegeben.  
+Die im Testsetup geforderte Funktion, konnte mit dem Workaround des Verlinkens von zwei Layouts umgangen werden. Für die Anwendung von komplexeren Funktionen muss auf ein anderes Tool zurückgegriffen werden.
+Abschließend gesehen ist eine Quick´n´Dirty-Gestaltung mit Balsamiq möglich. Für das schnelle Gestalten eines Mockups, welcher ohne viel "Schnick Schnack" ausgestattet ist, ist Balsamiq genau richtig. Man erkennt zügig was machbar ist, aber auch wo die Grenzen von Balsamiq liegen.
 
 **Testsetup**  
 ![image](images/balsamiq/balsamiq1.png) 
 ![image](images/balsamiq/balsamiq2.png)
-
-`Das zweite Bild ist leider `
 
 **Bewertung**  
 
 
 Positiv  | Negativ
 ------------- | -------------
- Schneller Einstieg| Nur Verlinkungen möglich
- Kann das, was es verspricht`Und was verspricht es?</p>| Wenige Eigenschaften der Objekte `Was bedeutet das konkret?`
- Viele Objekte|
+ Schneller Einstieg | Nur Verlinkungen möglich
+ Viele Objekte| Keine erweiterten Eigenschaften der 
  
 
 
@@ -113,12 +110,12 @@ Kosten | 24$ - 160$
   
   
 **Review**  
-Auf den ersten Blick bietet Proto.io alle grundlegenden Funktionen `Was sind konkret 'grundlegende Funktionen?'`. Sind die gewünschten Objekte per Drag´n´Drop auf den Screen gezogen, können die Eigenschaften geändert und angepasst werden. Um dies zu tun öffnet sich nach jeder Auswahl eines Objekts, links oder rechts neben dem Objekt ein Fenster, mit allen gegebenen Eigenschaften. 
-Hier beginnt der zweite Eindruck von Proto.io. Das Fenster stört immer wieder bei der Bearbeitung der Objekte.`Warum oder wie stört es?`
-Auch die Anfangs üppig erscheinenden Objekte sucht man vergeblich, möchten spezifische Details für den Prototyp umgsetzen. `Letzter Satz ist zu schwammig. Hier ist nicht so ganz klar was gemeint ist.`
-Auch die Umsetzung des Tools für den Browser, macht nur Anfangs einen guten Eindruck. Sobald sich eine Vielzahl an Objekten auf dem Screen befinden, dauern Ladezeiten und Arbeitsvorgänge deutlich länger.  
-Für einen funktionalen Prototypen sind mehrere Funktionen in Proto.io vorhanden und können auf den einzelnen Screens eingesetzt werden. Der erstellte funktionale Prototyp kann dann in der internen Preview gezeigt und getestet werden.  
-Alles in allem bietet Proto.io nur die Basics, aber diese nicht gut `Was ist an den 'Bascis nicht gut und warum?'`. Im Rahmen des Testsetups wurde die kostenlose 15 Tägige Version von Proto.io genutzt. Wie sich die Vollversion verhält und welche Objekte in dieser Vorhanden sind, kann dabei nicht gesagt werden. 
+Sind die gewünschten Objekte per Drag´n´Drop auf den Screen gezogen, können die Eigenschaften geändert und angepasst werden. Dafür öffnet sich nach der Auswahl eines Objekts, links oder rechts neben dem Objekt ein Fenster, mit allen gegebenen Eigenschaften. 
+Sollen die Objekte verschoben oder skalieren werden, stört das Fenster immer wieder. Das Fenster öffnet sich bei jeder Auswahl eines Objekts und verhindert ein flüssiges Arbeiten am Mockup. 
+Auch die Umsetzung des Tools im Browser, macht nur Anfangs einen guten Eindruck. Sobald sich eine Vielzahl an Objekten auf dem Screen befinden, dauern Ladezeiten und Arbeitsvorgänge deutlich länger.  
+Für einen funktionalen Prototypen sind mehrere Funktionen in Proto.io vorhanden und können auf den einzelnen Screens eingesetzt werden. Das Testsetup konnte mit allen Funktionen umgesetzt werden. Der erstellte funktionale Prototyp kann dann in der internen Preview gezeigt und getestet werden.  
+Alles in allem bietet Proto.io keine erweiterten Eigenschaften und Funktionen. Das gelungene Design stellt die Objekte und Funktionen gut dar, enttäuscht jedoch in den weiteren Arbeitsabläufen. Das einfache Testsetup konnte nur mit Workarounds gestaltet werden und hinterlässt mit Proto.io ein noch nicht ausgereiftes Tool. 
+Im Rahmen des Testsetups wurde die kostenlose 15 Tägige Version von Proto.io genutzt. Wie sich die Vollversion verhält und welche Objekte in dieser Vorhanden sind, kann nicht gesagt werden. 
 
 
 **Testsetup**  
@@ -149,9 +146,10 @@ Kosten |Open-Source
   
   
 **Review**  
-Pencil bietet als Open-Source Software viele Objekte die genutzt werden können. Die Eigenschaften der Objekte sind nur bedingt einstellbar. Es muss sich mit der Größe, der Boarder und dem Background zufrieden geben werden. Eine Anordnung in der Tiefe ist mit Pencil ebenfalls nicht gegeben. Zieht man die Objekte auf den Screen, werden nachfolgende Objekte immer übergeordnet. Verlinkungen oder ein responsives Design kann mit Pencil nicht umgesetzt werden.  
-Für eine Open-Source Software bietet es die nötigsten Basics, um ein Mockup zu erstellen. Möchte man dies tun, muss darauf geachtet werden, dass gängige Shortcuts nur teilweise oder garnicht eingebunden sind.`Was sind gängige Shortcuts. Bitte konkreter werden.` Ebenso kann nur ein einzelnes oder alle Objekte auf dem Screen ausgewählt werden. Hat man alle Objekte ausgewählt, kann man diese nur kopieren, nicht jedoch bearbeiten. 
-Abschließend kann gesagt werden, dass Pencil sein Potenzial nicht voll ausschöpft und noch deutlich umfangreicher werden kann. Den einzigen Pluspunkt konnte Pencil durch den Aspekt der Open-Source Software sammeln. 
+Pencil bietet als Open-Source Software viele Objekte die für die Gestaltung genutzt werden können. Die Eigenschaften der Objekte sind dagegen nur bedingt einstellbar. Pencil bietet nur die Größe (Länge und Breite), die Boarder und den Background an, um die Objekte dem Mockup anzupassen. Eine Anordnung in der Tiefe ist mit Pencil ebenfalls nicht möglich. Zieht man die Objekte auf den Screen, werden nachfolgende Objekte immer übergeordnet. 
+Die im Testsetup benötigten Funktionen zum Verbinden des ersten Secreens mit einem weiteren Fenster wurden nicht angeboten. Auch das Verlinken von einzelnen Layouts ist mit Pencil nicht möglich, was einen Workaround zu den geforderten Funktionen dargestellt hätte.
+Für eine Open-Source Software bietet es die nötigsten Basics, um ein Mockup zu erstellen. Zu dem muss bei der Arbeit mit Pencil darauf geachtet werden, dass gängige Shortcuts nur teilweise oder garnicht eingebunden sind. Kopieren, Ausschneiden und Einfügen sind mit Pencil nicht möglich. Ebenso kann nur ein einzelnes oder alle Objekte auf dem Screen ausgewählt werden. Hat man alle Objekte ausgewählt, kann man diese nur kopieren, nicht jedoch bearbeiten. 
+Abschließend kann gesagt werden, dass Pencil sein Potenzial nicht voll ausschöpft und noch deutlich umfangreicher werden kann. Den einzigen Pluspunkt konnte Pencil durch die Entwicklung als Open-Source Software sammeln. 
 
 
 **Testsetup**  
@@ -166,8 +164,8 @@ Positiv  | Negativ
 ------------- | -------------
 Open Source | Schlechte Umsetzung im Detail
 Viele Objekte | Wenig Eigenschaften für Objekte
- | Keine Funktionen `Worauf bezogen?.`
- | Wenig Unterstützung für "Power-User" `Warum?.`
+ | Keine Funktionen 
+ | Keine Shortcuts
 
 
 
@@ -184,9 +182,10 @@ Kosten |19$ bis 29$ oder einmalig 495$
   
   
 **Review**  
-Justinmind bietet eine Vielzahl an Objekten und Funktionen. Vergleichbar mit Axure sind die einzusetzenden Objekte mit den verschiedensten Eigenschaften ausgestattet und können beliebig verändert und angepasst werden. Die Benutzung ist für den Laien, sowie den Power User schnell gelernt. Soll nicht nur ein einfaches Mockup, sondern auch ein funktioneller Prototyp gestaltet werden, bietet Justinmind eine Vielfalt an Möglichkeiten. Alle Objekte können mit Funktionen ausgestattet und so den Bedürfnissen angepasst werden. Besonders hervorzuheben ist hier auch das Dynamic Panel, welches eine Vielzahl an Möglichkeiten bietet, wie zum Beispiel das pop-up Fenster welches im Rahmen des Testsetup umgesetzt wurde.
+Justinmind bietet eine Vielzahl an Objekten und Funktionen. Vergleichbar zu Axure sind die angebotenen Objekte mit den verschiedensten Eigenschaften ausgestattet und können beliebig verändert und angepasst werden. Die Benutzung ist für den Laien, sowie den Power User schnell gelernt. Soll nicht nur ein einfaches Mockup, sondern auch ein funktioneller Prototyp gestaltet werden, bietet Justinmind eine Vielfalt an Möglichkeiten. Alle Objekte können mit Funktionen ausgestattet und so den Bedürfnissen angepasst werden. Besonders hervorzuheben ist hier auch das Dynamic Panel, welches die Möglichkeiten mit Justinmind erweitert. Das im Testsetup geforderte Pop-up Fenster konnte, ohne Workaround,  mit dem Dynamic Panel umgesetzt werden.
+Mit der Testversion konnte das Testsetup mit allen geforderten Aspekten umgesetzt werden. 
 Leider bietet Justinmind keine kostenlose Studenten und lehrenden Version an und muss monatlich oder jährlich bezahlt werden. Dafür bringt es eine, auf den ersten Blick, ausgereifte Software mit sich, die Axure das Wasser reichen kann. 
-In den Beispielen auf der Website, kann man sich von deutlich detaillierteren Prototypen mit vielen Funktionen beeindrucken lassen.
+In den Beispielen auf der Website, kann man sich von deutlich detaillierteren Prototypen mit unterschiedlichen Funktionen beeindrucken lassen.
 
 
 **Testsetup**  
@@ -201,7 +200,7 @@ Positiv  | Negativ
 ------------- | -------------
 Viele Objekte | In jedem Fall mit Kosten verbunden
 Viele Funktionen | Wenig online Hilfen, kleine Community
-Multiuser (Nur bei Anmeldung) `Bezieht sich das auf kollaboratives arbeiten?`|
+Kollaboratives Arbeiten (Nur bei Anmeldung) |
 Responsive Design |
 
 
@@ -219,8 +218,8 @@ Kosten |142$, Studierende oder Lehrende 13-20$
   
   
 **Review**  
-Antetype bietet ein volles Paket an Objekten und Funktionen. Dennoch konnte es in der Erstellung des Testsetup nicht überzeugen. Auf den ersten Blick wirkt die Software hochwertig, doch sind während des erstellens immer wieder kleinere Fehler aufgetreten, die zu einer unbefriedigenden Benutzung geführt haben. `Bitte Beispiele für die Fehler nennen.` Der grobe Aufbau des Setups konnte ausgeführt werden, dennoch fehlt die Funktion zum öffnen des pop-up Fenster zur Erstellung eines neuen Termins. Im Rahmen des kurzen Tests konnte dem Prototyp die Funktionen nicht hinzugefügt werden. 
-Obwohl Antetype viele Funktionen bietet, überzeugt es im Test nicht. 
+Antetype bietet ein volles Paket an Objekten und Funktionen. Dennoch konnte es in der Erstellung des Testsetup nicht überzeugen. Auf den ersten Blick wirkt die Software hochwertig, doch traten während der Umsetzung des Testsetups immer wieder kleinere Fehler auf, die zu einer unbefriedigenden Benutzung geführt haben. Eine Anordnung der Objekte im Vorder- oder Hintergrund schien nur zufällig möglich zu sein oder mit der genauen Planung, welche Objekte benötigt und eingesetzt werden. Der grobe Aufbau des Setups konnte ausgeführt werden, dennoch fehlt die Funktion zum öffnen des Pop-up Fensters zur Erstellung eines neuen Termins. Im Rahmen des kurzen Tests konnte dem Prototyp die Funktionen nicht hinzugefügt werden. 
+Obwohl Antetype viele Funktionen bietet, überzeugt es beim erstellen des Testsetups nicht. 
 
 
 **Testsetup**  
@@ -250,8 +249,9 @@ Kosten |0$ bis 20$
   
   
 **Review**  
-Moqups hält das was es verspricht `Und was verspricht es?`. Es können Mockups erstellt werden, die durch die Verlinkungen von verschiedenen Screens den Anschein eines funktionalen Prototyps erwecken. Ganz auf die Basics fixiert, bietet Moqups nur das Notwendigste, aber das gut `Zu unkonkret. Was ist das Notwendigste und warum oder was ist gut daran?`. Eine solide Auswahl an Objekten ermöglicht einfache Mockups. Leider wurde dabei auch an den Eigenschaften für die Objekte gespart, was eine individuelle Gestaltung schwierig macht. Objekte können nur im Background, ihrer Border und dem Text mit der zugehörigen Textfarbe geändert werden. Benötigt man hier mehr Flexibilität, muss zu einem anderen Tool gewechselt werden. 
-Moqups ist ein online Tool und kann somit auf allen Plattformen genutzt werden. Eine Anmeldung ist nicht notwendig, sodass man direkt beginnen kann sein Mockup zu gestalten. Mit einer Anmeldung können dann auch die Projekte gespeichert werden.    
+Moqups hält das was es verspricht: Es können Mockups erstellt werden, die durch die Verlinkungen von verschiedenen Screens den Anschein eines funktionalen Prototyps erwecken. 
+Ganz auf die Grundlagen fixiert, bietet Moqups nur das Notwendigste. Die Auswahl der wenigen Objekte, ermöglicht nur die Gestaltung einfacher Mockups. Dabei wurde ebenfalls an den Eigenschaften für die Objekte gespart, was eine individuelle Gestaltung erschwert. Objekte können im Background, ihrer Border und dem Text mit der zugehörigen Textfarbe geändert werden. Benötigt man hier mehr Flexibilität, muss zu einem anderen Tool gewechselt werden. Ist man mit den gebotenen Objekten und Eigenschaften zufrieden, kann Moqups helfen. Ein übersichtliches Design schafft eine gute Grundlage zum schnellen erstellen des Mockups. Während der Benutzung sind keine Fehler aufgetreten. Abgesehen von den Funktionen einer Verlinkung oder eines klickbaren Objektes, konnte das Testsetup zufriedenstellend umgesetzt werden.
+Moqups ist ein online Tool und kann auf allen Plattformen genutzt werden. Eine Anmeldung ist nicht notwendig, sodass direkt mit der Gestaltung des Mockups begonnen werden kann. Mit einer Anmeldung auf der Website, wird die Möglichkeit geboten die Mockups zu speichern.    
 Moqups bietet eine einfache Möglichkeit Mockups zu gestalten und verschiedene Screens zu verbinden. Möchte man nicht mehr, ist man hier genau richtig. 
 
 
@@ -267,7 +267,7 @@ Positiv  | Negativ
 ------------- | -------------
  Übersichtlich | Speichern & Export nur nach einer Anmeldung
  Ohne Anmeldung im Browser benutzbar| Wenige Objekte
-Multiuser |
+Kollaboratives Arbeiten|
  Preview ohne Anmeldung|
 
 
@@ -288,7 +288,8 @@ Kosten |150$ bis 5000$ (Angelehnt an Useranzahl)
 Das Interessante an ForeUI ist, dass es die Möglichkeit bietet, verschiedene Skins auszuwählen. Dabei kann zwischen fünf verschiedenen Skins entschieden werden. Hat man sich für einen Skin entschiedene, wird dieser sofort umgesetzt und man kann schnell erkennen wie sich der Skin auf das vorher erstellte Mockup auswirkt. Dafür werden u.a. die Skins „Hand Drawn“ oder „Mac OS X“ angeboten.  
 Neben dieser Funktionen, ist ForeUI gut zu benutzen und beinhaltet viele Features für ein genaues anordnen der Objekte. Man bekommt schnell einen Überblick was möglich ist und welche Eigenschaften den Objekten zugefügt werden können.  
 Mehr ist mit ForeUI nicht möglich. Mit den zu Verfügung gestellten Objekten wird nur ein kleiner Teil angeboten und auch die Möglichkeit einer Verlinkung von Screens, ist nicht gegeben.  
-Die guten Ansätzen verlieren sich schnell wieder, wenn man versuchen möchte seinen Mockup mit ForeUI umzusetzen. Die wenigen Objekte und zum Teil unverständliche Zuweisung in den Vordergrund oder Hintergrund wirken dazu bei,`Was genau ist mit dem letzten Teilsatz gemeint?.` dass ForeUI nicht überzeugen kann.  `Satzbau beim letzten Satz bitte prüfen.`
+Die guten Ansätzen verlieren sich schnell wieder, wenn man versuchen möchte seinen Mockup mit ForeUI umzusetzen.
+Nicht nur die wenigen Objekte die ForeUI anbietet führen dazu, dass ForeUI in der Umsetzung des Testsetups nicht überzeugt. Auch Zuweisungen der Objekte in den Vorder- oder Hintergrund sind nicht möglich. 
 
 
 **Testsetup**  
@@ -318,9 +319,9 @@ Kosten |15$ bis 40$
   
   
 **Review**  
-Nachdem man sich angemeldet hat, wird man direkt auf die Oberfläche zum erstellen des Prototypen geführt. Der erste Eindruck ist durchweg positiv. Ein schlankes Design lässt erkennen wozu UXPin fähig ist. Nach dem ersten Versuch, macht auch die Benutzung einen guten Eindruck. Die Eigenschaften der Objekte lassen sich durch ein Popup-Fenster schnell ändern, jedoch stehen dafür nicht viele Eigenschaften zu Verfügung. Die geringe Anzahl an Eigenschaften wird durch eine überaus füllige Liste an Objekten wieder kompensiert. Die Objekte sind in 35 verschiedenen Kategorien sortiert, was sie unübersichtlich macht. `Was wird unübersichtlich?`
-Ein weiterer Vorteil kann beim Onlinetool UXPin bei den gegebenen Funktionen gefunden werden. UXPin bietet verschiedene und viele Funktionen für einen klickbaren Prototypen. In der Preview kann dieser dann eindrucksvoll gezeigt werden. Ein kleiner Abstrich muss dabei jedoch hingenommen werden. Variablen können nicht angelegt und wiedergeben werden. Mit einer einfachen Show/Hide Funktion, lässt sich dies aber leicht umgehen. `Hier ist der Zusammenhang zwischen der Show/Hide Funktion und dem Anlegen von Variablen nicht klar.`  
-Alles in allem bietet UXPin viele Objekte und Funktionen und ist als Onlinetool gut aufgestellt. Die Benutzung innerhalb der Erstellung des Testsetups war zu jeder Zeit gut und unkompliziert. 
+Nachdem man sich angemeldet hat, wird man direkt auf die Oberfläche zum erstellen des Prototypen geführt. Der erste Eindruck ist durchweg positiv. Ein schlankes Design lässt erkennen wozu UXPin fähig ist. Nach dem ersten Versuch, macht auch die Benutzung einen guten Eindruck. Die Eigenschaften der Objekte lassen sich durch ein Popup-Fenster schnell ändern, jedoch stehen dafür nicht viele Eigenschaften zu Verfügung. Die geringe Anzahl an Eigenschaften wird durch eine überaus füllige Liste an Objekten wieder kompensiert. Die Objekte sind in 35 verschiedenen Kategorien sortiert, was eine gezielte Auswahl der Objekte unübersichtlich macht
+Ein weiterer Vorteil im Onlinetool UXPin, bieten die zu verfügung gestellten Funktionen. UXPin stellt verschiedene und viele Funktionen für einen klickbaren Prototypen bereit. In der Preview von UXPin kann dieser eindrucksvoll gezeigt werden. Ein kleiner Abstrich muss dabei jedoch hingenommen werden. Variablen können nicht angelegt und wiedergeben werden. Möchte man dies erreichen, können Textfelder mit einer Show/Hide Funktion ausgestattet werden, die bei Klicken eines Objekts ausgelöst wird. In dem Workaround kann so eine Variable suggeriert werden. Für einen Prototypen mit mehreren Auswahlmöglichkeiten ist ein Workaround dieser Art jedoch nicht geeignet. 
+UXPin bietet viele Objekte und Funktionen und ist als Onlinetool gut aufgestellt. Die Benutzung innerhalb der Erstellung des Testsetups war zu jeder Zeit gut und unkompliziert. 
 
 
 
@@ -336,8 +337,8 @@ Positiv  | Negativ
 ------------- | -------------
  Viele Objekte |  Nur mit Anmeldung nutzbar
 Viele Funktionen | 
-Multiuser |
-Responsice Design|
+Kollaboratives Arbeiten|
+Responsive Design|
 
 
 ### InvisionApp
@@ -352,15 +353,16 @@ Kosten | Kostenlos
   
   
 **Review**  
-Ein ganz anderes Konzept verfolgt Invisionapp. Invisionapp bietet die Möglichkeit eigene angefertigte Designs in klickbare Prototypen umzuwandeln. Dabei scheint der klickbare Prototyp nur ein Nebeneffekt des gesamten Konzepts zu sein. Kollaboratives arbeiten wird in Invisionapp groß geschrieben. Weitere Benutzer können eingeladen werden, welche am gesamten Prototyp mitarbeiten können. Dabei geht es vor allem darum, den Prototypen zu verbessern in dem man Markierungen setzt und diese kommentiert, dem Ersteller unabhängige Kommentare schreibt oder sich durch Invisonapp zueinander verbinden lässt, wenn man nicht über den Prototyp schreiben, sondern reden möchte. `Ist hier mit 'reden' ein Audiochat gemeint?`
-Sollten Probleme nicht durch Kommentare oder Gespräche zu lösen sein, bietet Invisionapp die Möglichkeit das „Whiteboard“ zu nutzen. Alle eingeladenen Benutzer können in Echtzeit auf das Whiteboard zeichnen und so ihrem Problem genügend Ausdruck verleihen. 
-Ab von allen gängigen getesteten Tools, bieten Invisonapp eine Plattform zum Kommunizieren `Satzbau bitte überprüfen. 'Ab von allen gängigen getesteten Tool' hört sich seltsam an.`. Der eigene Prototyp gerät etwas in den Hintergrund und kann auch nicht auf Invisonapp verändert werden. Hat man Bildbearbeitungsprogramme oder andere Tools zur Hand, bietet Invisonapp die notwendige  kostenlose Ergänzung zu einem klickbaren Prototypen.
-`So richtig klar wird nicht, was Invisionapp kann und was es nicht kann. Ist es damit möglich Prototypen zu erstellen oder können Prototypen nur importiert werden und dann einzelne Screens über Verlinkungen verbunden werden? Oder können Entwürfe nur hochgeladen werden um sie zu bewerten?``Zu diesem Tool bitte noch Screenshots hinzufügen.`
+Ein ganz anderes Konzept verfolgt Invisionapp. Invisionapp bietet die Möglichkeit eigene angefertigte Designs in klickbare Prototypen umzuwandeln. Dazu müssen vorangefertigte Designs hochgeladen werden. Die hochgeladenen Designs können dann durch Verlinkungen zu einem klickbaren Prototyp miteinander verbunden werden. Dabei scheint der klickbare Prototyp nur ein Nebeneffekt des gesamten Konzepts zu sein. Das kollaborative Arbeiten mit Invisoionapp wird auf der Website detailiert dargestellt und Erklärt. Benutzer können eingeladen werden, um am gesamten Prototyp mitwirken zu können. Das Ziel ist dabei, den Prototypen zu verbessern in dem man Markierungen setzt und diese kommentiert, dem Ersteller unabhängige Kommentare schreibt oder sich durch Invisonapp in einem Audiochat zueinander verbinden lässt, wenn man nicht im Chat schreiben möchte.
+Sollten Probleme nicht durch Kommentare oder Gespräche zu lösen sein, bietet Invisionapp die Möglichkeit das „Whiteboard“ zu benutzen. Alle eingeladenen Benutzer können in Echtzeit auf das Whiteboard zeichnen und so ihrem Problem genügend Ausdruck verleihen. 
+
+Neben dem Verlinken von verschiedenen Designs, bieten Invisonapp eine Plattform zum Kommunizieren. Die eigenen Designs geraten in den Hintergrund und werden auch mit  Invisonapp nicht persistent verändert. Ist es dem Benutzer möglich mit  Bildbearbeitungssoftware oder andere Tools zuarbeiten, bietet Invisonapp eine kostenlose Ergänzung zu Tools, mit denen eigene Mockups und klickbare Prorotypen erstellt werden können.
 
 **Bewertung**  
 
 
 Positiv  | Negativ
 ------------- | -------------
- Multiuser |  Es kann nur mit vorgefertigten Designs gearbeitet werden
- Kommentare und History <span color="red">Wovon wird eine History erstellt?`| 
+ Kollaboratives Arbeiten |  Es kann nur mit vorgefertigten Designs gearbeitet werden
+ Kommentare im Desing |
+History der Arbeitsabläufe |
