@@ -149,7 +149,7 @@ Kosten |Open-Source
   
 **Review**  
 Pencil bietet als Open-Source Software viele Objekte die für die Gestaltung genutzt werden können. Die Eigenschaften der Objekte sind dagegen nur bedingt einstellbar. 
-Die Objekte können skaliert, sowie in der dicke der Boarder angepasst werden. Dazu ist es Möglich den Hintergrund durch verschiede Farben zu ändern.
+Die Objekte können skaliert, sowie in der dicke der Boarder angepasst werden. Dazu ist es möglich den Hintergrund durch verschiedene Farben zu ändern.
 Eine Anordnung in der Tiefe ist mit Pencil nicht möglich. Zieht man die Objekte auf den Screen, werden nachfolgende Objekte immer übergeordnet. 
 Die im Testsetup benötigten Funktionen zum Verbinden des ersten Secreens mit einem weiteren Fenster wurden nicht angeboten. Auch das Verlinken von einzelnen Layouts ist mit Pencil nicht möglich, was einen Workaround zu den geforderten Funktionen dargestellt hätte.
 Für eine Open-Source Software bietet es die nötigsten Basics, um ein Mockup zu erstellen. Zu dem muss bei der Arbeit mit Pencil darauf geachtet werden, dass gängige Shortcuts nur teilweise oder garnicht eingebunden sind. Kopieren, Ausschneiden und Einfügen sind mit Pencil nicht möglich. Ebenso kann nur ein einzelnes oder alle Objekte auf dem Screen ausgewählt werden. Hat man alle Objekte ausgewählt, kann man diese nur kopieren, nicht jedoch bearbeiten. 
