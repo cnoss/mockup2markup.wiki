@@ -220,7 +220,7 @@ Kosten |142$, Studierende oder Lehrende 13-20$
   
   
 **Review**  
-Antetype bietet ein volles Paket an Objekten und Funktionen. Dennoch konnte es in der Erstellung des Testsetup nicht überzeugen. Auf den ersten Blick wirkt die Software hochwertig, doch traten während der Umsetzung des Testsetups immer wieder kleinere Fehler auf, die zu einer unbefriedigenden Benutzung geführt haben. Eine Anordnung der Objekte im Vorder- oder Hintergrund schien nur zufällig möglich zu sein. Bei der Erstellung des Prototyps muss darauf geachtet werden, das Antetype diese Objekte automatisch in den Hintergrund stellt. 
+Antetype bietet ein volles Paket an Objekten und Funktionen. Dennoch konnte es in der Erstellung des Testsetup nicht überzeugen. Auf den ersten Blick wirkt die Software hochwertig, doch traten während der Umsetzung des Testsetups immer wieder kleinere Fehler auf, die zu einer unbefriedigenden Benutzung geführt haben. Eine Anordnung der Objekte im Vorder- oder Hintergrund schien nur zufällig möglich zu sein. Bei der Erstellung des Prototyps muss darauf geachtet werden, dass Antetype diese Objekte automatisch in den Hintergrund stellt. 
 Der grobe Aufbau des Setups konnte ausgeführt werden, dennoch fehlt die Funktion zum öffnen des Pop-up Fensters zur Erstellung eines neuen Termins. Im Rahmen des kurzen Tests konnte dem Prototyp die Funktionen nicht hinzugefügt werden. 
 Obwohl Antetype viele Funktionen bietet, überzeugt es beim Erstellen des Testsetups nicht. 
 
